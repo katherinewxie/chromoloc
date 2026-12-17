@@ -34,9 +34,9 @@ The source data in `results/` are enough to redraw every figure and table (`make
 
 | Command | Produces |
 |---|---|
-| `make cortex` | Figures 1–3 and 4a–c, Figures S1–S4, Tables S1–S7 and S10–S12 |
-| `make cerebellum` | Figure 4d, Table S8 |
-| `make colocalization` | Figure 5, Table S9. Needs `mpirun` with SCRIN 1.1.0 and InSTAnT 1.2.1 |
+| `make cortex` | Figures 1–3 and 4a–c, Figures S1–S4, Tables S1–S6 and S9–S12 |
+| `make cerebellum` | Figure 4d, Table S7 |
+| `make colocalization` | Figure 5, Table S8. Needs `mpirun` with SCRIN 1.1.0 and InSTAnT 1.2.1 |
 | `python scripts/cortex_0_train_score.py data/raw/cortex OUT --check` | Optional. Retrains the regressors from mouse 1 and compares them with `models/` |
 
 With the package versions in `requirements.txt`, these commands reproduce the published estimates.
