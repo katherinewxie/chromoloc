@@ -187,7 +187,7 @@ def figure1(out):
     f = plt.figure(figsize=(7.2, 8.05))
     X, S, H = (.02, .35, .68), .30, .30*7.2/8.05
     rows = (.672, .352, .022)
-    title(f, .012, .977, 'a', 'Idea: RNA that stays near its gene marks both homologs')
+    title(f, .012, .977, 'a', 'Hypothesis: RNA near its gene marks both homologs')
     title(f, .012, .656, 'b', 'One real cell')
     title(f, .012, .327, 'c', 'Three more cells, with other genes')
     schematic(f, [[x, rows[0], S, H] for x in X])
@@ -334,7 +334,7 @@ def figure4(out):
     a = f.add_axes([.20, .365, .30, .205])
     forest(a, [('Average position', g('chromosome - position')), ('Same RNA,\nrotated 180°', g('chromosome - rotated')), ('Maps of other\nchromosomes', g('chromosome - other chromosomes'))], MICE, 'Gain over each reference (nats)')
     a.set_xlim(-.012, .33); legend(a, MICE, loc='upper right', bbox_to_anchor=(1.07, 1.08))
-    title(f, .565, .605, 'c', 'More genes, better maps')
+    title(f, .565, .605, 'c', 'Effect of the number of genes')
     c_ = f.add_axes([.655, .365, .32, .205]); names = ('one gene', 'two genes', 'four genes')
     for k, (c, m, _) in MICE.items():
         v = -np.array([pick('gain', f'regional - {n} kept', group=k) for n in names]); x = np.arange(3)+.07*(2*k-5)
@@ -399,94 +399,6 @@ VIEWS = (('', 'All detections'), ('_remove', 'Repeats removed'), ('_strict', 'Re
 
 
 def figureS1(out):
-    """Pairs after repeats are removed, and without the most frequent gene."""
-    f = plt.figure(figsize=(7.2, 6.4))
-    panels = [('Pairs matching DNA (%)', ('match', 'match_reflected'), 100, ('RNA foci', 'One reflected'), (0, 92)), ('Axis, $R^2$ at 5–20 Mb', ('R2, 5-20, foci', 'R2, 5-20, radial'), 1, ('Two foci', 'Radial position'), (-.14, .58)),
-              ('Loci paired correctly (%)', ('line', 'one'), 100, ('Two foci', 'One focus'), (55, 94)), ('Any of five loci within 2 µm (%)', ('any, near', 'any, far'), 100, ('Foci near', 'Foci far'), (0, 112))]
-    for i, (label, names, scale, words, lim) in enumerate(panels):
-        x, y = .095+.49*(i % 2), .585-.485*(i//2)
-        title(f, x-.083, y+.365, 'abcd'[i], label); a = f.add_axes([x, y, .385, .30])
-        for j, subset in enumerate(('all', 'without Grm8')):
-            for v, (tag, _) in enumerate(VIEWS):
-                p = pair_picker(tag, subset, scale)
-                for k, (c, m, _) in MICE.items():
-                    for n, fill in zip(names, (c, 'white')):
-                        e, lo, hi = p(n, k); z = 3.6*j+v+.15*(2*k-5)
-                        a.errorbar(z, e, yerr=[[e-lo], [hi-e]], color=c, fmt=m, ms=4.8, mfc=fill, mew=1.1, elinewidth=1.1, capsize=1.6)
-            a.text(3.6*j+1, 1.012, ('All genes', 'Without $\\it{Grm8}$')[j], transform=a.get_xaxis_transform(), ha='center', va='bottom', fontsize=7.6)
-        a.axvline(2.8, color=GRID, lw=1); a.grid(axis='y', lw=.6, color=GRID)
-        if lim[0] < 0:
-            a.axhline(0, color=SUB, lw=.8)
-        a.set(xticks=[0, 1, 2, 3.6, 4.6, 5.6], xticklabels=['All', 'Removed', 'Strict']*2, ylim=lim, xlabel='Repeated detections')
-        a.legend([*(plt.Line2D([], [], color=c, marker=m, ls='none', ms=4.8) for c, m, _ in MICE.values()), plt.Line2D([], [], color=SUB, marker='o', ls='none', ms=4.8), plt.Line2D([], [], color=SUB, marker='o', mfc='white', ls='none', ms=4.8)],
-                 [*(m[2] for m in MICE.values()), *words], ncols=2, loc='upper right' if i != 1 else 'upper right', handletextpad=.1, columnspacing=.8, fontsize=6.8)
-    save(f, out, 'figureS1')
-
-
-def figureS2(out):
-    """Distribution of the gains of maps, and the gains after repeats are removed."""
-    t = read('cortex/estimates.tsv'); pick = picker(t[t.subset == 'all'])
-    f = plt.figure(figsize=(7.2, 2.9))
-    title(f, .012, .915, 'a', 'Gain over average position, map by map')
-    h = read('cortex/histogram.tsv'); b = f.add_axes([.07, .17, .37, .66])
-    for k, (c, _, name) in MICE.items():
-        d = h[(h.mouse == k) & (h.comparison == 'chromosome - position')]; inner = np.isfinite(d.low) & np.isfinite(d.high)
-        b.stairs(100*d.maps[inner]/d.maps.sum(), np.r_[d.low[inner], d.high[inner].iloc[-1]], color=c, lw=1.5)
-        up = t[(t.subset == 'all') & (t.name == 'chromosome - position') & (t.mouse == k)].positive.iloc[0]
-        b.text(.57, .95-.22*(k-2), f'{name}\n{100*up:.0f}% of maps above 0', transform=b.transAxes, va='top', fontsize=7.4)
-        b.plot([.54], [.91-.22*(k-2)], color=c, marker='s', ms=5, transform=b.transAxes)
-    b.axvline(0, color=SUB, lw=.8); b.set(xlabel='Gain in one map (nats per DNA position)', ylabel='Maps (%)', xlim=(-1.5, 2), ylim=(0, None)); b.grid(axis='y', lw=.6, color=GRID)
-    title(f, .475, .915, 'b', 'Gains after removing repeated detections')
-    r = read('cortex/estimates_remove.tsv'); pr = picker(r[r.subset == 'all']); d_ = f.add_axes([.68, .17, .30, .66])
-    names = [('Over average position', 'chromosome - position'), ('Over other chromosomes', 'chromosome - other chromosomes'), ('Over best gene', 'regional - best gene')]
-    for i, (_, n) in enumerate(names):
-        for j, k in enumerate(MICE):
-            for v, pk in enumerate((pick, pr)):
-                e, lo, hi = pk('gain', n, group=k); y = 2-i+.27-.18*(2*j+v)
-                d_.errorbar(e, y, xerr=[[e-lo], [hi-e]], color=MICE[k][0], fmt=MICE[k][1], ms=5, mfc='white' if v else MICE[k][0], mew=1.1, elinewidth=1.2, capsize=1.8, zorder=4)
-    d_.set(yticks=range(3), yticklabels=[n[0] for n in names[::-1]], ylim=(-.6, 2.5), xlim=(-.01, .24), xlabel='Gain (nats per DNA position)'); d_.tick_params(axis='y', length=0)
-    d_.spines['left'].set_visible(False); d_.axvline(0, color=SUB, lw=.8); d_.grid(axis='x', lw=.6, color=GRID)
-    d_.legend([plt.Line2D([], [], color=SUB, marker='o', ls='none', ms=5), plt.Line2D([], [], color=SUB, marker='o', ls='none', ms=5, mfc='white')], ['All detections', 'Repeats removed'], loc='lower right', bbox_to_anchor=(1.03, -.02), handletextpad=.2)
-    save(f, out, 'figureS2')
-
-
-# Supplementary Figure 3 ------------------------------------------------------------------
-
-def figureS3(out):
-    t = read('cortex/estimates.tsv'); t = t[t.subset == 'all']; pick, pct = picker(t), picker(t, 100)
-    f = plt.figure(figsize=(7.2, 5.3))
-    title(f, .012, .955, 'a', 'Adding genomic position barely helps')
-    a = f.add_axes([.235, .65, .245, .26])
-    g = lambda name: {k: pick('gain', name, group=k) for k in MICE}
-    forest(a, [('RNA over\naverage position', g('chromosome - position')), ('Pooling over\nbest gene', g('regional - best gene')),
-               ('Regional over\nchromosome map', g('regional - chromosome'))], MICE, 'Gain (nats per DNA position)')
-    a.set_xlim(-.008, .15); legend(a, MICE, loc='lower right', bbox_to_anchor=(1.05, .02))
-    title(f, .535, .955, 'b', 'Most of the gain occurs near panel genes')
-    b = f.add_axes([.61, .65, .365, .26]); bands = ['1-2', '2-5', '5-10', '10-20', '>20']
-    for k, (c, m, _) in MICE.items():
-        for i, n in enumerate(bands):
-            v = [1000*x for x in pick('gain by distance to gene', n, group=k)]; interval(b, i+.08*(2*k-5), v[0], v[1], v[2], c, m, True)
-    b.axhline(0, color=SUB, lw=.8); b.grid(axis='y', lw=.6, color=GRID)
-    b.set(xticks=range(5), xticklabels=[s.replace('-', '–') for s in bands], xlabel='Distance from locus to nearest panel gene (Mb)', ylabel='Regional gain\n(10$^{-3}$ nats)')
-    title(f, .012, .515, 'c', 'Average position orders two loci better than RNA does')
-    bands = ['2-5', '5-10', '10-20', '20-40', '40-80', '>80']
-    series = {'RNA map': ('regional', BLUE, 'o'), 'Average position': ('position', ORANGE, 'D'), 'Both': ('combined_regional', GREEN, 's')}
-    for j, k in enumerate(MICE):
-        x = f.add_axes([.075+.465*j, .12, .435, .335])
-        for s, (key, c, m) in series.items():
-            v = np.array([pct('order accuracy', f'{key}, {n} Mb', group=k) for n in bands])
-            x.plot(v[:, 0], color=c, lw=1.6, marker=m, ms=5, mec='white', mew=.5, label=s); x.fill_between(range(6), v[:, 1], v[:, 2], color=c, alpha=.18, lw=0)
-        x.axhline(50, color=SUB, lw=.8, ls='--'); x.text(5.15, 50.15, 'chance', ha='right', va='bottom', fontsize=7.2, color=SUB)
-        x.set(xticks=range(6), xticklabels=[s.replace('-', '–') for s in bands], yticks=[50, 55, 60, 65], ylim=(49, 68), xlabel='Separation of the two loci (Mb)'); x.grid(axis='y', lw=.6, color=GRID)
-        x.set_title(MICE[k][2], fontsize=8, loc='right', pad=3)
-        if not j:
-            x.set_ylabel('Correct order (%)'); x.legend(loc='upper left')
-        else:
-            x.set_yticklabels([])
-    save(f, out, 'figureS3')
-
-
-def figureS4(out):
     """Controls of the pairs, and where the maps work."""
     q, pct, t = checks(), checks(100), read('checks/estimates.tsv')
     f = plt.figure(figsize=(7.2, 7.9))
@@ -528,6 +440,92 @@ def figureS4(out):
     for k, (col, m, name) in MICE.items():
         v = r[r.mouse == k]; h.plot(100*v.predicted, 100*v.observed, color=col, marker=m, ms=4.5, lw=1, mec='white', mew=.5, label=name)
     h.plot([5, 32], [5, 32], color=SUB, lw=.8, ls='--'); h.set(xlim=(5, 31), ylim=(5, 31), xlabel='Predicted (%)', ylabel='Observed (%)'); h.grid(lw=.6, color=GRID)
+    save(f, out, 'figureS1')
+
+
+def figureS2(out):
+    """Pairs after repeats are removed, and without the most frequent gene."""
+    f = plt.figure(figsize=(7.2, 6.4))
+    panels = [('Pairs matching DNA (%)', ('match', 'match_reflected'), 100, ('RNA foci', 'One reflected'), (0, 92)), ('Axis, $R^2$ at 5–20 Mb', ('R2, 5-20, foci', 'R2, 5-20, radial'), 1, ('Two foci', 'Radial position'), (-.14, .58)),
+              ('Loci paired correctly (%)', ('line', 'one'), 100, ('Two foci', 'One focus'), (55, 94)), ('Any of five loci within 2 µm (%)', ('any, near', 'any, far'), 100, ('Foci near', 'Foci far'), (0, 112))]
+    for i, (label, names, scale, words, lim) in enumerate(panels):
+        x, y = .095+.49*(i % 2), .585-.485*(i//2)
+        title(f, x-.083, y+.365, 'abcd'[i], label); a = f.add_axes([x, y, .385, .30])
+        for j, subset in enumerate(('all', 'without Grm8')):
+            for v, (tag, _) in enumerate(VIEWS):
+                p = pair_picker(tag, subset, scale)
+                for k, (c, m, _) in MICE.items():
+                    for n, fill in zip(names, (c, 'white')):
+                        e, lo, hi = p(n, k); z = 3.6*j+v+.15*(2*k-5)
+                        a.errorbar(z, e, yerr=[[e-lo], [hi-e]], color=c, fmt=m, ms=4.8, mfc=fill, mew=1.1, elinewidth=1.1, capsize=1.6)
+            a.text(3.6*j+1, 1.012, ('All genes', 'Without $\\it{Grm8}$')[j], transform=a.get_xaxis_transform(), ha='center', va='bottom', fontsize=7.6)
+        a.axvline(2.8, color=GRID, lw=1); a.grid(axis='y', lw=.6, color=GRID)
+        if lim[0] < 0:
+            a.axhline(0, color=SUB, lw=.8)
+        a.set(xticks=[0, 1, 2, 3.6, 4.6, 5.6], xticklabels=['All', 'Removed', 'Strict']*2, ylim=lim, xlabel='Repeated detections')
+        a.legend([*(plt.Line2D([], [], color=c, marker=m, ls='none', ms=4.8) for c, m, _ in MICE.values()), plt.Line2D([], [], color=SUB, marker='o', ls='none', ms=4.8), plt.Line2D([], [], color=SUB, marker='o', mfc='white', ls='none', ms=4.8)],
+                 [*(m[2] for m in MICE.values()), *words], ncols=2, loc='upper right' if i != 1 else 'upper right', handletextpad=.1, columnspacing=.8, fontsize=6.8)
+    save(f, out, 'figureS2')
+
+
+def figureS3(out):
+    """Distribution of the gains of maps, and the gains after repeats are removed."""
+    t = read('cortex/estimates.tsv'); pick = picker(t[t.subset == 'all'])
+    f = plt.figure(figsize=(7.2, 2.9))
+    title(f, .012, .915, 'a', 'Gain over average position, map by map')
+    h = read('cortex/histogram.tsv'); b = f.add_axes([.07, .17, .37, .66])
+    for k, (c, _, name) in MICE.items():
+        d = h[(h.mouse == k) & (h.comparison == 'chromosome - position')]; inner = np.isfinite(d.low) & np.isfinite(d.high)
+        b.stairs(100*d.maps[inner]/d.maps.sum(), np.r_[d.low[inner], d.high[inner].iloc[-1]], color=c, lw=1.5)
+        up = t[(t.subset == 'all') & (t.name == 'chromosome - position') & (t.mouse == k)].positive.iloc[0]
+        b.text(.57, .95-.22*(k-2), f'{name}\n{100*up:.0f}% of maps above 0', transform=b.transAxes, va='top', fontsize=7.4)
+        b.plot([.54], [.91-.22*(k-2)], color=c, marker='s', ms=5, transform=b.transAxes)
+    b.axvline(0, color=SUB, lw=.8); b.set(xlabel='Gain in one map (nats per DNA position)', ylabel='Maps (%)', xlim=(-1.5, 2), ylim=(0, None)); b.grid(axis='y', lw=.6, color=GRID)
+    title(f, .475, .915, 'b', 'Gains after removing repeated detections')
+    r = read('cortex/estimates_remove.tsv'); pr = picker(r[r.subset == 'all']); d_ = f.add_axes([.68, .17, .30, .66])
+    names = [('Over average position', 'chromosome - position'), ('Over other chromosomes', 'chromosome - other chromosomes'), ('Over best gene', 'regional - best gene')]
+    for i, (_, n) in enumerate(names):
+        for j, k in enumerate(MICE):
+            for v, pk in enumerate((pick, pr)):
+                e, lo, hi = pk('gain', n, group=k); y = 2-i+.27-.18*(2*j+v)
+                d_.errorbar(e, y, xerr=[[e-lo], [hi-e]], color=MICE[k][0], fmt=MICE[k][1], ms=5, mfc='white' if v else MICE[k][0], mew=1.1, elinewidth=1.2, capsize=1.8, zorder=4)
+    d_.set(yticks=range(3), yticklabels=[n[0] for n in names[::-1]], ylim=(-.6, 2.5), xlim=(-.01, .24), xlabel='Gain (nats per DNA position)'); d_.tick_params(axis='y', length=0)
+    d_.spines['left'].set_visible(False); d_.axvline(0, color=SUB, lw=.8); d_.grid(axis='x', lw=.6, color=GRID)
+    d_.legend([plt.Line2D([], [], color=SUB, marker='o', ls='none', ms=5), plt.Line2D([], [], color=SUB, marker='o', ls='none', ms=5, mfc='white')], ['All detections', 'Repeats removed'], loc='lower right', bbox_to_anchor=(1.03, -.02), handletextpad=.2)
+    save(f, out, 'figureS3')
+
+
+def figureS4(out):
+    t = read('cortex/estimates.tsv'); t = t[t.subset == 'all']; pick, pct = picker(t), picker(t, 100)
+    f = plt.figure(figsize=(7.2, 5.3))
+    title(f, .012, .955, 'a', 'Gain from genomic position')
+    a = f.add_axes([.235, .65, .245, .26])
+    g = lambda name: {k: pick('gain', name, group=k) for k in MICE}
+    forest(a, [('RNA over\naverage position', g('chromosome - position')), ('Pooling over\nbest gene', g('regional - best gene')),
+               ('Regional over\nchromosome map', g('regional - chromosome'))], MICE, 'Gain (nats per DNA position)')
+    a.set_xlim(-.008, .15); legend(a, MICE, loc='lower right', bbox_to_anchor=(1.05, .02))
+    title(f, .535, .955, 'b', 'Most of the gain occurs near panel genes')
+    b = f.add_axes([.61, .65, .365, .26]); bands = ['1-2', '2-5', '5-10', '10-20', '>20']
+    for k, (c, m, _) in MICE.items():
+        for i, n in enumerate(bands):
+            v = [1000*x for x in pick('gain by distance to gene', n, group=k)]; interval(b, i+.08*(2*k-5), v[0], v[1], v[2], c, m, True)
+    b.axhline(0, color=SUB, lw=.8); b.grid(axis='y', lw=.6, color=GRID)
+    b.set(xticks=range(5), xticklabels=[s.replace('-', '–') for s in bands], xlabel='Distance from locus to nearest panel gene (Mb)', ylabel='Regional gain\n(10$^{-3}$ nats)')
+    title(f, .012, .515, 'c', 'Average position orders two loci better than RNA does')
+    bands = ['2-5', '5-10', '10-20', '20-40', '40-80', '>80']
+    series = {'RNA map': ('regional', BLUE, 'o'), 'Average position': ('position', ORANGE, 'D'), 'Both': ('combined_regional', GREEN, 's')}
+    for j, k in enumerate(MICE):
+        x = f.add_axes([.075+.465*j, .12, .435, .335])
+        for s, (key, c, m) in series.items():
+            v = np.array([pct('order accuracy', f'{key}, {n} Mb', group=k) for n in bands])
+            x.plot(v[:, 0], color=c, lw=1.6, marker=m, ms=5, mec='white', mew=.5, label=s); x.fill_between(range(6), v[:, 1], v[:, 2], color=c, alpha=.18, lw=0)
+        x.axhline(50, color=SUB, lw=.8, ls='--'); x.text(5.15, 50.15, 'chance', ha='right', va='bottom', fontsize=7.2, color=SUB)
+        x.set(xticks=range(6), xticklabels=[s.replace('-', '–') for s in bands], yticks=[50, 55, 60, 65], ylim=(49, 68), xlabel='Separation of the two loci (Mb)'); x.grid(axis='y', lw=.6, color=GRID)
+        x.set_title(MICE[k][2], fontsize=8, loc='right', pad=3)
+        if not j:
+            x.set_ylabel('Correct order (%)'); x.legend(loc='upper left')
+        else:
+            x.set_yticklabels([])
     save(f, out, 'figureS4')
 
 

@@ -24,7 +24,7 @@ def span(v, digits):
 
 def coverage():
     t = read('cortex/counts.tsv')
-    names = dict(mouse='Mouse', centers='Cell centers', assigned_rna='Assigned RNA detections', maxima='RNA maxima',
+    names = dict(mouse='Mouse', centers='Cell centers', assigned_rna='Assigned RNA detections', maxima='RNA foci',
                  cells_with_maps='Cells with a map', eligible_maps='Maps', mean_genes='Genes per map', maps_five_genes='Maps with five or more genes',
                  maps_in_dna_cells='Maps in cells with DNA', measured_maps='Measured maps', measured_cells='Cells with measured maps', measured_loci='Measured loci')
     return table(['Section', *map(str, t.section)],
@@ -46,7 +46,7 @@ def gains():
     names = [('Chromosome map over average position', 'chromosome - position'), ('Chromosome map over cell center', 'chromosome - center'),
              ('Chromosome map over rotated RNA', 'chromosome - rotated'), ('Chromosome map over other chromosomes', 'chromosome - other chromosomes'), None,
              ('Regional map over average position', 'regional - position'), ('Regional map over chromosome map', 'regional - chromosome'),
-             ('Regional map over best gene', 'regional - best gene'), ('Regional map over best maximum', 'regional - best maximum'),
+             ('Regional map over best gene', 'regional - best gene'), ('Regional map over best focus', 'regional - best maximum'),
              ('Regional map over fit without scores', 'regional - unscored'), None,
              ('All genes over leading gene', 'regional - one gene kept'), ('All genes over two leading genes', 'regional - two genes kept'),
              ('All genes over four leading genes', 'regional - four genes kept'), None,

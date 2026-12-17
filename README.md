@@ -9,7 +9,7 @@ Enough exonic RNA stays near its gene to show where homologous chromosomes lie. 
 Python 3.11 or later and a C++17 compiler (`g++`, with OpenMP) are needed.
 
 ```bash
-git clone https://github.com/katherinewxie/rna-localization.git && cd rna-localization
+git clone https://github.com/katherinewxie/chromoloc.git && cd chromoloc
 python -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
 python examples/locate_chromosome.py   # one chromosome in one cell, a few seconds
@@ -34,9 +34,9 @@ The source data in `results/` are enough to redraw every figure and table (`make
 
 | Command | Produces |
 |---|---|
-| `make cortex` | Figures 1–3 and 4a–c, Figures S1–S4, Tables S1–S9 and S12 |
-| `make cerebellum` | Figure 4d, Table S10 |
-| `make colocalization` | Figure 5, Table S11. Needs `mpirun` with SCRIN 1.1.0 and InSTAnT 1.2.1 |
+| `make cortex` | Figures 1–3 and 4a–c, Figures S1–S4, Tables S1–S7 and S10–S12 |
+| `make cerebellum` | Figure 4d, Table S8 |
+| `make colocalization` | Figure 5, Table S9. Needs `mpirun` with SCRIN 1.1.0 and InSTAnT 1.2.1 |
 | `python scripts/cortex_0_train_score.py data/raw/cortex OUT --check` | Optional. Retrains the regressors from mouse 1 and compares them with `models/` |
 
 With the package versions in `requirements.txt`, these commands reproduce the published estimates.

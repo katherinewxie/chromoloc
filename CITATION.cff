@@ -4,7 +4,7 @@ title: "Inferring homologous chromosome organization from conventional spatial t
 type: software
 version: 1.0.0
 license: MIT
-repository-code: "https://github.com/katherinewxie/rna-localization"
+repository-code: "https://github.com/katherinewxie/chromoloc"
 authors:
   - family-names: Xie
     given-names: Katherine
