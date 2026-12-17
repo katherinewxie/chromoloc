@@ -1,0 +1,4 @@
+name	sha256	url
+GSM9730462.parquet	ebea2a3152eb2991231b2d83f5ec76cb896e93e73f31670efb015aba5d8cc003	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9730nnn/GSM9730462/suppl/GSM9730462_WTM_transcripts.parquet.gz
+GSM9939628.parquet	46d6821debe49d13fe711a7c0750000bb2a71b84b015bbe3e8d3ce6efabda15f	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9939nnn/GSM9939628/suppl/GSM9939628_Virgin1_1.tar.gz
+ncbiRefSeqCurated.txt.gz	31b4c77f90b3cd0f9bc694996a97fc0c2eaa237d386263157c8a7f6fa2a9e291	https://hgdownload.soe.ucsc.edu/goldenPath/mm10/database/ncbiRefSeqCurated.txt.gz

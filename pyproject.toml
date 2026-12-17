@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chromoloc"
+version = "1.0.0"
+description = "Infer the organization of homologous chromosomes from exonic RNA images"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = ["numpy", "scipy", "pandas", "pyarrow", "matplotlib"]
+
+[project.urls]
+Repository = "https://github.com/katherinewxie/rna-localization"
+
+[project.optional-dependencies]
+train = ["scikit-learn"]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["chromoloc", "chromoloc.native"]
+
+[tool.setuptools.package-data]
+"chromoloc.native" = ["*.cpp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

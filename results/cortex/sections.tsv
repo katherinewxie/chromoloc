@@ -1,0 +1,373 @@
+mouse	subset	kind	name	maps	fields	estimate	lo	hi	positive
+2, section 1	all	gain	chromosome - position	39061	120	0.13454832	0.12755956	0.14153709	0.6275569
+2, section 1	all	gain	chromosome - rotated	39061	120	0.29642885	0.28433533	0.30852236	0.72422621
+2, section 1	all	gain	chromosome - other chromosomes	37996	120	0.21390829	0.20468249	0.22313409	0.75821139
+2, section 1	all	gain	chromosome - center	39061	120	0.14422957	0.1372193	0.15123985	0.64173984
+2, section 1	all	gain	regional - position	39061	120	0.13886895	0.13159548	0.14614241	0.63196027
+2, section 1	all	gain	regional - center	39061	120	0.1485502	0.14125742	0.15584298	0.64670643
+2, section 1	all	gain	regional - best gene	39061	120	0.051671473	0.049017234	0.054325711	0.59243235
+2, section 1	all	gain	regional - best maximum	39061	120	0.091884377	0.087102078	0.096666676	0.62169427
+2, section 1	all	gain	regional - unscored	39061	120	0.087152186	0.082275416	0.092028955	0.66004455
+2, section 1	all	gain	regional - chromosome	39061	120	0.0043206244	0.0039603171	0.0046809318	0.56542331
+2, section 1	all	gain	regional - one gene kept	39061	120	0.053236578	0.050675564	0.055797592	0.57341082
+2, section 1	all	gain	regional - two genes kept	39061	120	0.025869515	0.024255549	0.027483482	0.4609457
+2, section 1	all	gain	regional - four genes kept	39061	120	0.0095713682	0.0087606086	0.010382128	0.31571132
+2, section 1	all	gain	position - center	39061	120	0.0096812503	0.0090951247	0.010267376	0.57225877
+2, section 1	all	gain	combined - position	39061	120	0.14670747	0.13956962	0.15384532	0.64463275
+2, section 1	all	gain	combined - regional	39061	120	0.007838521	0.0074091049	0.008267937	0.57602212
+2, section 1	all	gain	combined - combined chromosome	39061	120	0.0043155794	0.0039489674	0.0046821914	0.56452728
+2, section 1	all	gain by distance to gene	1-2	37159	120	0.010062265	0.0089534892	0.011171041	0.51734438
+2, section 1	all	gain by distance to gene	2-5	38969	120	0.0065926858	0.0060840528	0.0071013188	0.54989864
+2, section 1	all	gain by distance to gene	5-10	38932	120	0.0005724977	0.00034414609	0.00080084932	0.53197883
+2, section 1	all	gain by distance to gene	10-20	31793	120	-0.00034660185	-0.00060923682	-8.3966871e-05	0.52451798
+2, section 1	all	gain by distance to gene	>20	7930	120	0.00085200059	0.00031954206	0.0013844591	0.55359395
+2, section 1	all	order accuracy	regional, 2-5 Mb	38948	120	0.52160649	0.51940283	0.52381014	0.97907466
+2, section 1	all	order accuracy	regional, 5-10 Mb	39005	120	0.52772948	0.52542927	0.53002969	0.99043712
+2, section 1	all	order accuracy	regional, 10-20 Mb	39053	120	0.53810179	0.53575539	0.5404482	0.99723453
+2, section 1	all	order accuracy	regional, 20-40 Mb	39060	120	0.54994682	0.54733317	0.55256046	0.9984639
+2, section 1	all	order accuracy	regional, 40-80 Mb	38991	120	0.55667063	0.55375271	0.55958856	0.98979252
+2, section 1	all	order accuracy	regional, >80 Mb	34951	120	0.57091738	0.56662517	0.57520958	0.92987325
+2, section 1	all	order accuracy	regional, 20-80 Mb	39060	120	0.55460648	0.55199747	0.55721548	0.99953917
+2, section 1	all	order accuracy	regional, 20-80, >5 from genes Mb	38403	120	0.53475395	0.53209361	0.5374143	0.95148816
+2, section 1	all	order accuracy	regional, 20-80, >10 from genes Mb	12470	120	0.52604224	0.51950992	0.53257455	0.77032879
+2, section 1	all	order accuracy	best_gene, 2-5 Mb	38948	120	0.51770353	0.51561533	0.51979172	0.97892061
+2, section 1	all	order accuracy	best_gene, 5-10 Mb	39005	120	0.52361241	0.5213814	0.52584341	0.99000128
+2, section 1	all	order accuracy	best_gene, 10-20 Mb	39053	120	0.53329399	0.53111686	0.53547111	0.99702968
+2, section 1	all	order accuracy	best_gene, 20-40 Mb	39060	120	0.5414137	0.53912508	0.54370231	0.9984639
+2, section 1	all	order accuracy	best_gene, 40-80 Mb	38991	120	0.54896536	0.54622433	0.55170638	0.98920264
+2, section 1	all	order accuracy	best_gene, >80 Mb	34951	120	0.56351887	0.55930882	0.56772892	0.92303511
+2, section 1	all	order accuracy	best_gene, 20-80 Mb	39060	120	0.54660954	0.54427895	0.54894013	0.99948797
+2, section 1	all	order accuracy	best_gene, 20-80, >5 from genes Mb	38403	120	0.52932328	0.52680075	0.53184581	0.95260787
+2, section 1	all	order accuracy	best_gene, 20-80, >10 from genes Mb	12470	120	0.52481795	0.5178635	0.5317724	0.77457899
+2, section 1	all	order accuracy	best_maximum, 2-5 Mb	38948	120	0.5135598	0.51168714	0.51543246	0.97920304
+2, section 1	all	order accuracy	best_maximum, 5-10 Mb	39005	120	0.51801195	0.5161884	0.5198355	0.9895398
+2, section 1	all	order accuracy	best_maximum, 10-20 Mb	39053	120	0.52408169	0.52230214	0.52586123	0.99690165
+2, section 1	all	order accuracy	best_maximum, 20-40 Mb	39060	120	0.53032698	0.52824713	0.53240682	0.99815668
+2, section 1	all	order accuracy	best_maximum, 40-80 Mb	38991	120	0.53671776	0.53426267	0.53917285	0.98715088
+2, section 1	all	order accuracy	best_maximum, >80 Mb	34951	120	0.54750374	0.54372362	0.55128386	0.91485222
+2, section 1	all	order accuracy	best_maximum, 20-80 Mb	39060	120	0.53464478	0.53268234	0.53660723	0.99915515
+2, section 1	all	order accuracy	best_maximum, 20-80, >5 from genes Mb	38403	120	0.52077171	0.5182295	0.52331393	0.94966539
+2, section 1	all	order accuracy	best_maximum, 20-80, >10 from genes Mb	12470	120	0.5129226	0.50636477	0.51948042	0.75862069
+2, section 1	all	order accuracy	rotated, 2-5 Mb	38948	120	0.49892899	0.49696641	0.50089158	0.97702064
+2, section 1	all	order accuracy	rotated, 5-10 Mb	39005	120	0.50004369	0.49807413	0.50201325	0.98923215
+2, section 1	all	order accuracy	rotated, 10-20 Mb	39053	120	0.49798189	0.49633341	0.49963038	0.995903
+2, section 1	all	order accuracy	rotated, 20-40 Mb	39060	120	0.49776505	0.49592692	0.49960319	0.99697901
+2, section 1	all	order accuracy	rotated, 40-80 Mb	38991	120	0.49564842	0.4934634	0.49783343	0.98684312
+2, section 1	all	order accuracy	rotated, >80 Mb	34951	120	0.49353363	0.4904028	0.49666446	0.90875798
+2, section 1	all	order accuracy	rotated, 20-80 Mb	39060	120	0.49632088	0.49453136	0.49811039	0.99879672
+2, section 1	all	order accuracy	rotated, 20-80, >5 from genes Mb	38403	120	0.49493902	0.49235875	0.4975193	0.94268677
+2, section 1	all	order accuracy	rotated, 20-80, >10 from genes Mb	12470	120	0.49448583	0.48681101	0.50216066	0.74490778
+2, section 1	all	order accuracy	position, 2-5 Mb	38948	120	0.56298401	0.56063034	0.56533768	0.98261785
+2, section 1	all	order accuracy	position, 5-10 Mb	39005	120	0.58242412	0.58021863	0.58462961	0.993206
+2, section 1	all	order accuracy	position, 10-20 Mb	39053	120	0.59168536	0.58927728	0.59409344	0.99782347
+2, section 1	all	order accuracy	position, 20-40 Mb	39060	120	0.60155384	0.59896463	0.60414305	0.99930876
+2, section 1	all	order accuracy	position, 40-80 Mb	38991	120	0.61053411	0.60773868	0.61332955	0.99530661
+2, section 1	all	order accuracy	position, >80 Mb	34951	120	0.60521403	0.60179023	0.60863784	0.96080227
+2, section 1	all	order accuracy	position, 20-80 Mb	39060	120	0.60689329	0.60433696	0.60944962	0.99979519
+2, section 1	all	order accuracy	position, 20-80, >5 from genes Mb	38403	120	0.61324377	0.61015333	0.61633421	0.97320522
+2, section 1	all	order accuracy	position, 20-80, >10 from genes Mb	12470	120	0.63985069	0.63333456	0.64636682	0.85629511
+2, section 1	all	order accuracy	combined_regional, 2-5 Mb	38948	120	0.56035217	0.558237	0.56246734	0.98351648
+2, section 1	all	order accuracy	combined_regional, 5-10 Mb	39005	120	0.57822354	0.57608435	0.58036272	0.99348801
+2, section 1	all	order accuracy	combined_regional, 10-20 Mb	39053	120	0.59059755	0.58824135	0.59295374	0.9979259
+2, section 1	all	order accuracy	combined_regional, 20-40 Mb	39060	120	0.6064152	0.604067	0.60876339	0.99923195
+2, section 1	all	order accuracy	combined_regional, 40-80 Mb	38991	120	0.61951681	0.61703186	0.62200176	0.9953579
+2, section 1	all	order accuracy	combined_regional, >80 Mb	34951	120	0.62670818	0.62333385	0.63008251	0.95736889
+2, section 1	all	order accuracy	combined_regional, 20-80 Mb	39060	120	0.6145951	0.61232012	0.61687007	0.99974398
+2, section 1	all	order accuracy	combined_regional, 20-80, >5 from genes Mb	38403	120	0.61255711	0.60989825	0.61521597	0.97083561
+2, section 1	all	order accuracy	combined_regional, 20-80, >10 from genes Mb	12470	120	0.63114268	0.62534825	0.6369371	0.84843625
+2, section 1	all	order accuracy	combined_chromosome, 2-5 Mb	38948	120	0.55657752	0.55430581	0.55884922	0.98248947
+2, section 1	all	order accuracy	combined_chromosome, 5-10 Mb	39005	120	0.57443485	0.57229671	0.576573	0.99351365
+2, section 1	all	order accuracy	combined_chromosome, 10-20 Mb	39053	120	0.58315669	0.58082215	0.58549124	0.99777226
+2, section 1	all	order accuracy	combined_chromosome, 20-40 Mb	39060	120	0.59306476	0.59071919	0.59541033	0.99938556
+2, section 1	all	order accuracy	combined_chromosome, 40-80 Mb	38991	120	0.60276657	0.6001927	0.60534044	0.99528096
+2, section 1	all	order accuracy	combined_chromosome, >80 Mb	34951	120	0.59915729	0.59606212	0.60225246	0.95877085
+2, section 1	all	order accuracy	combined_chromosome, 20-80 Mb	39060	120	0.59888294	0.59656105	0.60120484	0.99984639
+2, section 1	all	order accuracy	combined_chromosome, 20-80, >5 from genes Mb	38403	120	0.60531821	0.60245546	0.60818095	0.9728667
+2, section 1	all	order accuracy	combined_chromosome, 20-80, >10 from genes Mb	12470	120	0.63276779	0.62672339	0.63881218	0.85404972
+2, section 1	all	order difference	regional - best_gene, 2-5 Mb	38948	120	0.0039029587	0.002065801	0.0057401164	0.34404847
+2, section 1	all	order difference	regional - best_gene, 5-10 Mb	39005	120	0.004117073	0.0024796307	0.0057545153	0.38113062
+2, section 1	all	order difference	regional - best_gene, 10-20 Mb	39053	120	0.0048078081	0.0035512245	0.0060643916	0.42816173
+2, section 1	all	order difference	regional - best_gene, 20-40 Mb	39060	120	0.0085331188	0.007185862	0.0098803757	0.47135177
+2, section 1	all	order difference	regional - best_gene, 40-80 Mb	38991	120	0.0077052782	0.0061961909	0.0092143656	0.47500705
+2, section 1	all	order difference	regional - best_gene, >80 Mb	34951	120	0.0073985115	0.0048319279	0.0099650952	0.39792853
+2, section 1	all	order difference	regional - best_gene, 20-80 Mb	39060	120	0.0079969369	0.0068061535	0.0091877204	0.49864311
+2, section 1	all	order difference	regional - best_gene, 20-80, >5 from genes Mb	38403	120	0.0054306731	0.0034687316	0.0073926146	0.39811994
+2, section 1	all	order difference	regional - best_gene, 20-80, >10 from genes Mb	12470	120	0.0012242858	-0.0047313265	0.0071798981	0.24450682
+2, section 1	all	order difference	regional - position, 2-5 Mb	38948	120	-0.041377524	-0.044565922	-0.038189126	0.35652665
+2, section 1	all	order difference	regional - position, 5-10 Mb	39005	120	-0.054694641	-0.057818969	-0.051570313	0.35023715
+2, section 1	all	order difference	regional - position, 10-20 Mb	39053	120	-0.053583568	-0.056526115	-0.05064102	0.36995877
+2, section 1	all	order difference	regional - position, 20-40 Mb	39060	120	-0.051607024	-0.055119796	-0.048094251	0.3969022
+2, section 1	all	order difference	regional - position, 40-80 Mb	38991	120	-0.053863479	-0.05763516	-0.050091798	0.41112051
+2, section 1	all	order difference	regional - position, >80 Mb	34951	120	-0.034296656	-0.039216489	-0.029376822	0.43071729
+2, section 1	all	order difference	regional - position, 20-80 Mb	39060	120	-0.052286812	-0.055732525	-0.0488411	0.40202253
+2, section 1	all	order difference	regional - position, 20-80, >5 from genes Mb	38403	120	-0.078489817	-0.082688322	-0.074291312	0.36234148
+2, section 1	all	order difference	regional - position, 20-80, >10 from genes Mb	12470	120	-0.11380846	-0.12269879	-0.10491812	0.28396151
+2, section 1	all	order difference	combined_regional - position, 2-5 Mb	38948	120	-0.0026318346	-0.0045981187	-0.00066555053	0.33552429
+2, section 1	all	order difference	combined_regional - position, 5-10 Mb	39005	120	-0.0042005845	-0.0060086387	-0.0023925304	0.37118318
+2, section 1	all	order difference	combined_regional - position, 10-20 Mb	39053	120	-0.0010878137	-0.0029824097	0.00080678225	0.42306609
+2, section 1	all	order difference	combined_regional - position, 20-40 Mb	39060	120	0.0048613581	0.0028468548	0.0068758614	0.46231439
+2, section 1	all	order difference	combined_regional - position, 40-80 Mb	38991	120	0.0089826961	0.006794586	0.011170806	0.47349388
+2, section 1	all	order difference	combined_regional - position, >80 Mb	34951	120	0.021494144	0.018204773	0.024783514	0.4382135
+2, section 1	all	order difference	combined_regional - position, 20-80 Mb	39060	120	0.0077018072	0.0057704124	0.009633202	0.49121864
+2, section 1	all	order difference	combined_regional - position, 20-80, >5 from genes Mb	38403	120	-0.00068666375	-0.002907258	0.0015339305	0.3839023
+2, section 1	all	order difference	combined_regional - position, 20-80, >10 from genes Mb	12470	120	-0.0087080158	-0.013941045	-0.0034749865	0.20785886
+2, section 1	all	order difference	combined_regional - combined_chromosome, 2-5 Mb	38948	120	0.0037746567	0.0019478682	0.0056014452	0.32425285
+2, section 1	all	order difference	combined_regional - combined_chromosome, 5-10 Mb	39005	120	0.0037886829	0.0021589038	0.0054184619	0.37874631
+2, section 1	all	order difference	combined_regional - combined_chromosome, 10-20 Mb	39053	120	0.007440853	0.0055855186	0.0092961875	0.43645815
+2, section 1	all	order difference	combined_regional - combined_chromosome, 20-40 Mb	39060	120	0.01335044	0.011505046	0.015195834	0.48358935
+2, section 1	all	order difference	combined_regional - combined_chromosome, 40-80 Mb	38991	120	0.016750238	0.014755411	0.018745065	0.49116463
+2, section 1	all	order difference	combined_regional - combined_chromosome, >80 Mb	34951	120	0.027550889	0.024508026	0.030593753	0.4419616
+2, section 1	all	order difference	combined_regional - combined_chromosome, 20-80 Mb	39060	120	0.015712152	0.013959237	0.017465068	0.5140809
+2, section 1	all	order difference	combined_regional - combined_chromosome, 20-80, >5 from genes Mb	38403	120	0.0072389011	0.0053364273	0.0091413748	0.38582923
+2, section 1	all	order difference	combined_regional - combined_chromosome, 20-80, >10 from genes Mb	12470	120	-0.0016251105	-0.0054099061	0.0021596852	0.1776263
+2, section 1	all	disk	predicted	39061	120	0.15448759	0.15360952	0.15536566	1
+2, section 1	all	disk	observed	39061	120	0.17428902	0.1718824	0.17669564	0.80550933
+2, section 1	all	disk	predicted - observed	39061	120	-0.019801432	-0.021793289	-0.017809575	0.50712987
+3, section 2	all	gain	chromosome - position	32511	184	0.11120924	0.10571937	0.1166991	0.60828643
+3, section 2	all	gain	chromosome - rotated	32511	184	0.23663661	0.22786664	0.24540657	0.70557657
+3, section 2	all	gain	chromosome - other chromosomes	30795	183	0.17374923	0.16752541	0.17997305	0.73261893
+3, section 2	all	gain	chromosome - center	32511	184	0.12142247	0.11594781	0.12689713	0.62477315
+3, section 2	all	gain	regional - position	32511	184	0.11507877	0.10944125	0.12071629	0.61210052
+3, section 2	all	gain	regional - center	32511	184	0.125292	0.11966928	0.13091472	0.62784904
+3, section 2	all	gain	regional - best gene	32511	184	0.045126035	0.042808501	0.04744357	0.58026514
+3, section 2	all	gain	regional - best maximum	32511	184	0.075978455	0.072308196	0.079648714	0.60198087
+3, section 2	all	gain	regional - unscored	32511	184	0.064851259	0.061694315	0.068008203	0.64375135
+3, section 2	all	gain	regional - chromosome	32511	184	0.0038695318	0.0035867871	0.0041522766	0.55824183
+3, section 2	all	gain	regional - one gene kept	32511	184	0.044285679	0.042158755	0.046412602	0.56008736
+3, section 2	all	gain	regional - two genes kept	32511	184	0.023650386	0.022266911	0.025033862	0.4557842
+3, section 2	all	gain	regional - four genes kept	32511	184	0.0094797739	0.0086144595	0.010345088	0.30860324
+3, section 2	all	gain	position - center	32511	184	0.010213234	0.0095613308	0.010865137	0.58549414
+3, section 2	all	gain	combined - position	32511	184	0.12353403	0.11805554	0.12901251	0.62557288
+3, section 2	all	gain	combined - regional	32511	184	0.0084552581	0.0079546544	0.0089558619	0.56519332
+3, section 2	all	gain	combined - combined chromosome	32511	184	0.0039013038	0.0036123554	0.0041902522	0.55765741
+3, section 2	all	gain by distance to gene	1-2	30523	184	0.0094255144	0.0084337249	0.010417304	0.50630672
+3, section 2	all	gain by distance to gene	2-5	32411	184	0.0060873693	0.0056992678	0.0064754709	0.54802382
+3, section 2	all	gain by distance to gene	5-10	32332	184	0.00018730238	-3.3493918e-05	0.00040809867	0.52860943
+3, section 2	all	gain by distance to gene	10-20	25384	184	-0.00093137225	-0.0011879974	-0.00067474711	0.52363694
+3, section 2	all	gain by distance to gene	>20	5882	183	0.00032284164	-0.00026481194	0.00091049523	0.5516831
+3, section 2	all	order accuracy	regional, 2-5 Mb	32313	184	0.51968655	0.51763832	0.52173479	0.96540092
+3, section 2	all	order accuracy	regional, 5-10 Mb	32450	184	0.52791454	0.52569654	0.53013255	0.98597843
+3, section 2	all	order accuracy	regional, 10-20 Mb	32500	184	0.53667132	0.53446686	0.53887579	0.99569231
+3, section 2	all	order accuracy	regional, 20-40 Mb	32501	184	0.5437725	0.54131078	0.54623422	0.99720009
+3, section 2	all	order accuracy	regional, 40-80 Mb	32430	184	0.54988223	0.54698423	0.55278022	0.986679
+3, section 2	all	order accuracy	regional, >80 Mb	28781	184	0.56777272	0.56362243	0.57192301	0.92602759
+3, section 2	all	order accuracy	regional, 20-80 Mb	32507	184	0.54790996	0.54543425	0.55038567	0.99904636
+3, section 2	all	order accuracy	regional, 20-80, >5 from genes Mb	31797	184	0.53091714	0.52767443	0.53415984	0.93757273
+3, section 2	all	order accuracy	regional, 20-80, >10 from genes Mb	9653	184	0.52410551	0.51621511	0.5319959	0.76048897
+3, section 2	all	order accuracy	best_gene, 2-5 Mb	32313	184	0.51565593	0.51345944	0.51785242	0.96546282
+3, section 2	all	order accuracy	best_gene, 5-10 Mb	32450	184	0.52520122	0.522723	0.52767943	0.98570108
+3, section 2	all	order accuracy	best_gene, 10-20 Mb	32500	184	0.53276581	0.5305624	0.53496921	0.99618462
+3, section 2	all	order accuracy	best_gene, 20-40 Mb	32501	184	0.53754237	0.53517257	0.53991217	0.99720009
+3, section 2	all	order accuracy	best_gene, 40-80 Mb	32430	184	0.54535911	0.54233816	0.54838007	0.98677151
+3, section 2	all	order accuracy	best_gene, >80 Mb	28781	184	0.56392512	0.55966408	0.56818616	0.92088531
+3, section 2	all	order accuracy	best_gene, 20-80 Mb	32507	184	0.54276033	0.54024659	0.54527407	0.99920017
+3, section 2	all	order accuracy	best_gene, 20-80, >5 from genes Mb	31797	184	0.52815444	0.524898	0.53141088	0.94118942
+3, section 2	all	order accuracy	best_gene, 20-80, >10 from genes Mb	9653	184	0.5209085	0.51324878	0.52856821	0.75997099
+3, section 2	all	order accuracy	best_maximum, 2-5 Mb	32313	184	0.51279268	0.51036312	0.51522224	0.96521524
+3, section 2	all	order accuracy	best_maximum, 5-10 Mb	32450	184	0.51792861	0.51549649	0.52036073	0.98514638
+3, section 2	all	order accuracy	best_maximum, 10-20 Mb	32500	184	0.52267896	0.52065904	0.52469889	0.99529231
+3, section 2	all	order accuracy	best_maximum, 20-40 Mb	32501	184	0.52781079	0.52561539	0.53000618	0.99667703
+3, section 2	all	order accuracy	best_maximum, 40-80 Mb	32430	184	0.53273132	0.5298769	0.53558574	0.98473636
+3, section 2	all	order accuracy	best_maximum, >80 Mb	28781	184	0.54586569	0.542068	0.54966338	0.91039227
+3, section 2	all	order accuracy	best_maximum, 20-80 Mb	32507	184	0.53110669	0.52881022	0.53340316	0.99883102
+3, section 2	all	order accuracy	best_maximum, 20-80, >5 from genes Mb	31797	184	0.52151444	0.51865108	0.52437781	0.93662924
+3, section 2	all	order accuracy	best_maximum, 20-80, >10 from genes Mb	9653	184	0.51010936	0.50274751	0.51747122	0.747954
+3, section 2	all	order accuracy	rotated, 2-5 Mb	32313	184	0.49694368	0.49459516	0.49929221	0.96196577
+3, section 2	all	order accuracy	rotated, 5-10 Mb	32450	184	0.49873558	0.49662674	0.50084442	0.98446841
+3, section 2	all	order accuracy	rotated, 10-20 Mb	32500	184	0.50034917	0.49839866	0.50229968	0.99495385
+3, section 2	all	order accuracy	rotated, 20-40 Mb	32501	184	0.49909759	0.49712423	0.50107096	0.99587705
+3, section 2	all	order accuracy	rotated, 40-80 Mb	32430	184	0.49362432	0.49113853	0.49611011	0.98347209
+3, section 2	all	order accuracy	rotated, >80 Mb	28781	184	0.49325526	0.4897892	0.49672131	0.9044856
+3, section 2	all	order accuracy	rotated, 20-80 Mb	32507	184	0.4961589	0.49426388	0.49805393	0.99867721
+3, section 2	all	order accuracy	rotated, 20-80, >5 from genes Mb	31797	184	0.49465803	0.49154405	0.49777202	0.93074818
+3, section 2	all	order accuracy	rotated, 20-80, >10 from genes Mb	9653	184	0.4960672	0.48871085	0.50342355	0.73863048
+3, section 2	all	order accuracy	position, 2-5 Mb	32313	184	0.56614185	0.56332917	0.56895453	0.97239501
+3, section 2	all	order accuracy	position, 5-10 Mb	32450	184	0.58089745	0.57833473	0.58346017	0.98755008
+3, section 2	all	order accuracy	position, 10-20 Mb	32500	184	0.59034205	0.58772027	0.59296382	0.99729231
+3, section 2	all	order accuracy	position, 20-40 Mb	32501	184	0.60225618	0.59954616	0.6049662	0.99895388
+3, section 2	all	order accuracy	position, 40-80 Mb	32430	184	0.61123934	0.60837722	0.61410146	0.99444958
+3, section 2	all	order accuracy	position, >80 Mb	28781	184	0.60773547	0.60384925	0.6116217	0.95952191
+3, section 2	all	order accuracy	position, 20-80 Mb	32507	184	0.60791498	0.6051926	0.61063736	0.99956932
+3, section 2	all	order accuracy	position, 20-80, >5 from genes Mb	31797	184	0.61220535	0.60862401	0.61578669	0.96622323
+3, section 2	all	order accuracy	position, 20-80, >10 from genes Mb	9653	184	0.63786649	0.63015509	0.6455779	0.84978763
+3, section 2	all	order accuracy	combined_regional, 2-5 Mb	32313	184	0.56644302	0.56386155	0.5690245	0.97180701
+3, section 2	all	order accuracy	combined_regional, 5-10 Mb	32450	184	0.57905688	0.57672329	0.58139047	0.98761171
+3, section 2	all	order accuracy	combined_regional, 10-20 Mb	32500	184	0.59241317	0.5902821	0.59454423	0.99713846
+3, section 2	all	order accuracy	combined_regional, 20-40 Mb	32501	184	0.60615002	0.60366451	0.60863553	0.99867696
+3, section 2	all	order accuracy	combined_regional, 40-80 Mb	32430	184	0.61892635	0.61628556	0.62156713	0.99395621
+3, section 2	all	order accuracy	combined_regional, >80 Mb	28781	184	0.62816264	0.62438984	0.63193544	0.95642959
+3, section 2	all	order accuracy	combined_regional, 20-80 Mb	32507	184	0.61431698	0.61187554	0.61675843	0.99960009
+3, section 2	all	order accuracy	combined_regional, 20-80, >5 from genes Mb	31797	184	0.61130652	0.60802588	0.61458715	0.96238639
+3, section 2	all	order accuracy	combined_regional, 20-80, >10 from genes Mb	9653	184	0.63261792	0.62527434	0.63996151	0.84388273
+3, section 2	all	order accuracy	combined_chromosome, 2-5 Mb	32313	184	0.56155231	0.55881287	0.56429175	0.97202364
+3, section 2	all	order accuracy	combined_chromosome, 5-10 Mb	32450	184	0.57463722	0.5721078	0.57716663	0.98773498
+3, section 2	all	order accuracy	combined_chromosome, 10-20 Mb	32500	184	0.58437619	0.58185626	0.58689611	0.99741538
+3, section 2	all	order accuracy	combined_chromosome, 20-40 Mb	32501	184	0.59553702	0.59295352	0.59812052	0.9987385
+3, section 2	all	order accuracy	combined_chromosome, 40-80 Mb	32430	184	0.60440904	0.60160699	0.6072111	0.99432624
+3, section 2	all	order accuracy	combined_chromosome, >80 Mb	28781	184	0.60435344	0.60051467	0.60819222	0.9599041
+3, section 2	all	order accuracy	combined_chromosome, 20-80 Mb	32507	184	0.60122107	0.59860858	0.60383356	0.99963085
+3, section 2	all	order accuracy	combined_chromosome, 20-80, >5 from genes Mb	31797	184	0.60457155	0.60113665	0.60800646	0.96414756
+3, section 2	all	order accuracy	combined_chromosome, 20-80, >10 from genes Mb	9653	184	0.62910814	0.6219534	0.63626288	0.84657619
+3, section 2	all	order difference	regional - best_gene, 2-5 Mb	32313	184	0.0040306243	0.0022058017	0.005855447	0.31949989
+3, section 2	all	order difference	regional - best_gene, 5-10 Mb	32450	184	0.0027133243	0.00095760801	0.0044690407	0.35473035
+3, section 2	all	order difference	regional - best_gene, 10-20 Mb	32500	184	0.0039055144	0.0023487193	0.0054623096	0.41009231
+3, section 2	all	order difference	regional - best_gene, 20-40 Mb	32501	184	0.0062301298	0.0047098942	0.0077503654	0.45924741
+3, section 2	all	order difference	regional - best_gene, 40-80 Mb	32430	184	0.0045231124	0.0028596914	0.0061865333	0.46268887
+3, section 2	all	order difference	regional - best_gene, >80 Mb	28781	184	0.0038476016	0.0012615114	0.0064336918	0.38355165
+3, section 2	all	order difference	regional - best_gene, 20-80 Mb	32507	184	0.0051496285	0.0038404342	0.0064588227	0.48564924
+3, section 2	all	order difference	regional - best_gene, 20-80, >5 from genes Mb	31797	184	0.0027626911	0.00023774178	0.0052876404	0.37770859
+3, section 2	all	order difference	regional - best_gene, 20-80, >10 from genes Mb	9653	184	0.0031970084	-0.0030832318	0.0094772485	0.23308816
+3, section 2	all	order difference	regional - position, 2-5 Mb	32313	184	-0.046455299	-0.049846198	-0.0430644	0.34453625
+3, section 2	all	order difference	regional - position, 5-10 Mb	32450	184	-0.052982905	-0.056139562	-0.049826248	0.35174114
+3, section 2	all	order difference	regional - position, 10-20 Mb	32500	184	-0.053670725	-0.057322985	-0.050018465	0.37224615
+3, section 2	all	order difference	regional - position, 20-40 Mb	32501	184	-0.058483684	-0.062142579	-0.05482479	0.3835882
+3, section 2	all	order difference	regional - position, 40-80 Mb	32430	184	-0.061357114	-0.065218674	-0.057495554	0.40040086
+3, section 2	all	order difference	regional - position, >80 Mb	28781	184	-0.039962754	-0.045072977	-0.034852532	0.4214586
+3, section 2	all	order difference	regional - position, 20-80 Mb	32507	184	-0.060005023	-0.063538018	-0.056472029	0.39203864
+3, section 2	all	order difference	regional - position, 20-80, >5 from genes Mb	31797	184	-0.081288217	-0.085926285	-0.076650148	0.35575683
+3, section 2	all	order difference	regional - position, 20-80, >10 from genes Mb	9653	184	-0.11376099	-0.12482377	-0.1026982	0.28094893
+3, section 2	all	order difference	combined_regional - position, 2-5 Mb	32313	184	0.00030117322	-0.0018182591	0.0024206056	0.31219633
+3, section 2	all	order difference	combined_regional - position, 5-10 Mb	32450	184	-0.0018405641	-0.0036757096	-5.4185207e-06	0.35605547
+3, section 2	all	order difference	combined_regional - position, 10-20 Mb	32500	184	0.0020711173	0.00011907491	0.0040231598	0.41683077
+3, section 2	all	order difference	combined_regional - position, 20-40 Mb	32501	184	0.0038938368	0.0019300493	0.0058576244	0.44798622
+3, section 2	all	order difference	combined_regional - position, 40-80 Mb	32430	184	0.0076870053	0.0056658861	0.0097081245	0.46426149
+3, section 2	all	order difference	combined_regional - position, >80 Mb	28781	184	0.020427168	0.017577061	0.023277275	0.4279212
+3, section 2	all	order difference	combined_regional - position, 20-80 Mb	32507	184	0.0064020049	0.0045981762	0.0082058337	0.48448027
+3, section 2	all	order difference	combined_regional - position, 20-80, >5 from genes Mb	31797	184	-0.00089883625	-0.0032508907	0.0014532182	0.35754945
+3, section 2	all	order difference	combined_regional - position, 20-80, >10 from genes Mb	9653	184	-0.0052485681	-0.010226656	-0.0002704803	0.18408785
+3, section 2	all	order difference	combined_regional - combined_chromosome, 2-5 Mb	32313	184	0.0048907145	0.0029518358	0.0068295931	0.295949
+3, section 2	all	order difference	combined_regional - combined_chromosome, 5-10 Mb	32450	184	0.0044196667	0.002671912	0.0061674214	0.35146379
+3, section 2	all	order difference	combined_regional - combined_chromosome, 10-20 Mb	32500	184	0.0080369802	0.0061269776	0.0099469827	0.424
+3, section 2	all	order difference	combined_regional - combined_chromosome, 20-40 Mb	32501	184	0.010613	0.008839259	0.012386741	0.46010892
+3, section 2	all	order difference	combined_regional - combined_chromosome, 40-80 Mb	32430	184	0.014517301	0.012544772	0.01648983	0.47841505
+3, section 2	all	order difference	combined_regional - combined_chromosome, >80 Mb	28781	184	0.023809198	0.021003966	0.026614431	0.42764324
+3, section 2	all	order difference	combined_regional - combined_chromosome, 20-80 Mb	32507	184	0.013095914	0.011399761	0.014792066	0.50152275
+3, section 2	all	order difference	combined_regional - combined_chromosome, 20-80, >5 from genes Mb	31797	184	0.006734961	0.0046103834	0.0088595387	0.35726641
+3, section 2	all	order difference	combined_regional - combined_chromosome, 20-80, >10 from genes Mb	9653	184	0.0035097812	-0.00034241694	0.0073619792	0.15373459
+3, section 2	all	disk	predicted	32511	184	0.14115223	0.14057218	0.14173228	1
+3, section 2	all	disk	observed	32511	184	0.16251659	0.16055485	0.16447833	0.78585709
+3, section 2	all	disk	predicted - observed	32511	184	-0.021364359	-0.023202782	-0.019525936	0.50899695
+3, section 3	all	gain	chromosome - position	36077	149	0.09970948	0.093884508	0.10553445	0.58097957
+3, section 3	all	gain	chromosome - rotated	36077	149	0.25216607	0.24181576	0.26251637	0.69354436
+3, section 3	all	gain	chromosome - other chromosomes	34637	149	0.18879999	0.18084075	0.19675924	0.73303115
+3, section 3	all	gain	chromosome - center	36077	149	0.10859624	0.10270342	0.11448906	0.59187294
+3, section 3	all	gain	regional - position	36077	149	0.1033858	0.097385566	0.10938603	0.58394545
+3, section 3	all	gain	regional - center	36077	149	0.11227256	0.10620051	0.1183446	0.59525459
+3, section 3	all	gain	regional - best gene	36077	149	0.034209663	0.03161464	0.036804687	0.5444466
+3, section 3	all	gain	regional - best maximum	36077	149	0.062836198	0.059028042	0.066644355	0.56814591
+3, section 3	all	gain	regional - unscored	36077	149	0.058561827	0.054798302	0.062325352	0.60606481
+3, section 3	all	gain	regional - chromosome	36077	149	0.0036763168	0.0033873325	0.0039653011	0.56124401
+3, section 3	all	gain	regional - one gene kept	36077	149	0.037287001	0.034713886	0.039860116	0.52817585
+3, section 3	all	gain	regional - two genes kept	36077	149	0.018302169	0.016747927	0.019856412	0.40468997
+3, section 3	all	gain	regional - four genes kept	36077	149	0.006567005	0.0058180087	0.0073160014	0.26191202
+3, section 3	all	gain	position - center	36077	149	0.0088867579	0.0083137215	0.0094597944	0.55730798
+3, section 3	all	gain	combined - position	36077	149	0.11165263	0.10573385	0.1175714	0.5945062
+3, section 3	all	gain	combined - regional	36077	149	0.0082668301	0.0078121256	0.0087215345	0.56936552
+3, section 3	all	gain	combined - combined chromosome	36077	149	0.0036629116	0.0033694076	0.0039564156	0.55916512
+3, section 3	all	gain by distance to gene	1-2	34225	149	0.0077059235	0.0067492423	0.0086626047	0.50480643
+3, section 3	all	gain by distance to gene	2-5	35996	149	0.0051681807	0.0047330427	0.0056033188	0.54314368
+3, section 3	all	gain by distance to gene	5-10	35912	149	0.00084853563	0.00065456599	0.0010425053	0.54814547
+3, section 3	all	gain by distance to gene	10-20	28610	149	0.00044935916	0.00019176106	0.00070695727	0.55424677
+3, section 3	all	gain by distance to gene	>20	6965	148	0.0025564637	0.00197335	0.0031395774	0.59296482
+3, section 3	all	order accuracy	regional, 2-5 Mb	35914	149	0.51884812	0.51644398	0.52125227	0.97499582
+3, section 3	all	order accuracy	regional, 5-10 Mb	36017	149	0.52568162	0.52344187	0.52792137	0.9888386
+3, section 3	all	order accuracy	regional, 10-20 Mb	36070	149	0.53365187	0.53150143	0.53580231	0.99675631
+3, section 3	all	order accuracy	regional, 20-40 Mb	36069	149	0.54069426	0.53848387	0.54290465	0.9977543
+3, section 3	all	order accuracy	regional, 40-80 Mb	36003	149	0.54640988	0.54355215	0.5492676	0.98919534
+3, section 3	all	order accuracy	regional, >80 Mb	32317	149	0.56173628	0.55809643	0.56537613	0.92783984
+3, section 3	all	order accuracy	regional, 20-80 Mb	36074	149	0.54462199	0.54224983	0.54699414	0.99922382
+3, section 3	all	order accuracy	regional, 20-80, >5 from genes Mb	35413	149	0.52790958	0.52470642	0.53111275	0.94372123
+3, section 3	all	order accuracy	regional, 20-80, >10 from genes Mb	10681	149	0.51421554	0.50594229	0.52248879	0.75255126
+3, section 3	all	order accuracy	best_gene, 2-5 Mb	35914	149	0.51507445	0.51293916	0.51720973	0.97421618
+3, section 3	all	order accuracy	best_gene, 5-10 Mb	36017	149	0.52339047	0.52136075	0.52542018	0.98933837
+3, section 3	all	order accuracy	best_gene, 10-20 Mb	36070	149	0.53053909	0.52857834	0.53249984	0.99670086
+3, section 3	all	order accuracy	best_gene, 20-40 Mb	36069	149	0.53666987	0.53466655	0.53867319	0.99772658
+3, section 3	all	order accuracy	best_gene, 40-80 Mb	36003	149	0.543786	0.54103563	0.54653637	0.98847318
+3, section 3	all	order accuracy	best_gene, >80 Mb	32317	149	0.55746454	0.55372856	0.56120052	0.92400285
+3, section 3	all	order accuracy	best_gene, 20-80 Mb	36074	149	0.54138479	0.53918674	0.54358283	0.9991961
+3, section 3	all	order accuracy	best_gene, 20-80, >5 from genes Mb	35413	149	0.52778241	0.52490023	0.53066459	0.94713806
+3, section 3	all	order accuracy	best_gene, 20-80, >10 from genes Mb	10681	149	0.51831207	0.51088108	0.52574306	0.76013482
+3, section 3	all	order accuracy	best_maximum, 2-5 Mb	35914	149	0.51249745	0.51032133	0.51467358	0.97502367
+3, section 3	all	order accuracy	best_maximum, 5-10 Mb	36017	149	0.518504	0.51651511	0.52049288	0.98875531
+3, section 3	all	order accuracy	best_maximum, 10-20 Mb	36070	149	0.52389006	0.52226056	0.52551956	0.99650679
+3, section 3	all	order accuracy	best_maximum, 20-40 Mb	36069	149	0.52756858	0.52579417	0.52934299	0.99767113
+3, section 3	all	order accuracy	best_maximum, 40-80 Mb	36003	149	0.53372217	0.53101691	0.53642742	0.98664
+3, section 3	all	order accuracy	best_maximum, >80 Mb	32317	149	0.54491883	0.54128155	0.54855612	0.91598849
+3, section 3	all	order accuracy	best_maximum, 20-80 Mb	36074	149	0.53151658	0.52948466	0.53354851	0.99914066
+3, section 3	all	order accuracy	best_maximum, 20-80, >5 from genes Mb	35413	149	0.52278709	0.51986637	0.52570781	0.94482252
+3, section 3	all	order accuracy	best_maximum, 20-80, >10 from genes Mb	10681	149	0.51733011	0.50972374	0.52493647	0.75489186
+3, section 3	all	order accuracy	rotated, 2-5 Mb	35914	149	0.50042131	0.49811225	0.50273036	0.9717102
+3, section 3	all	order accuracy	rotated, 5-10 Mb	36017	149	0.49984243	0.49827933	0.50140554	0.98592331
+3, section 3	all	order accuracy	rotated, 10-20 Mb	36070	149	0.49938651	0.49751067	0.50126235	0.99553646
+3, section 3	all	order accuracy	rotated, 20-40 Mb	36069	149	0.49891357	0.49708179	0.50074536	0.99664532
+3, section 3	all	order accuracy	rotated, 40-80 Mb	36003	149	0.4965809	0.49419152	0.49897027	0.98644557
+3, section 3	all	order accuracy	rotated, >80 Mb	32317	149	0.49590582	0.49249571	0.49931592	0.9135749
+3, section 3	all	order accuracy	rotated, 20-80 Mb	36074	149	0.49755136	0.49563553	0.49946718	0.99891889
+3, section 3	all	order accuracy	rotated, 20-80, >5 from genes Mb	35413	149	0.49663354	0.49402414	0.49924294	0.93739587
+3, section 3	all	order accuracy	rotated, 20-80, >10 from genes Mb	10681	149	0.49780928	0.49094513	0.50467343	0.73972474
+3, section 3	all	order accuracy	position, 2-5 Mb	35914	149	0.56468553	0.56228864	0.56708241	0.98048115
+3, section 3	all	order accuracy	position, 5-10 Mb	36017	149	0.58342685	0.5811136	0.5857401	0.99180942
+3, section 3	all	order accuracy	position, 10-20 Mb	36070	149	0.59077838	0.58854279	0.59301396	0.99747713
+3, section 3	all	order accuracy	position, 20-40 Mb	36069	149	0.59988431	0.59752256	0.60224606	0.99939006
+3, section 3	all	order accuracy	position, 40-80 Mb	36003	149	0.61003165	0.60721662	0.61284668	0.99597256
+3, section 3	all	order accuracy	position, >80 Mb	32317	149	0.60450701	0.60093592	0.6080781	0.96345577
+3, section 3	all	order accuracy	position, 20-80 Mb	36074	149	0.60613721	0.60368117	0.60859326	0.99988912
+3, section 3	all	order accuracy	position, 20-80, >5 from genes Mb	35413	149	0.61153605	0.60824324	0.61482887	0.96972863
+3, section 3	all	order accuracy	position, 20-80, >10 from genes Mb	10681	149	0.63769524	0.63059907	0.64479141	0.84860968
+3, section 3	all	order accuracy	combined_regional, 2-5 Mb	35914	149	0.56307238	0.56078765	0.56535711	0.9795066
+3, section 3	all	order accuracy	combined_regional, 5-10 Mb	36017	149	0.57848175	0.57643471	0.58052879	0.99130966
+3, section 3	all	order accuracy	combined_regional, 10-20 Mb	36070	149	0.58880231	0.58669059	0.59091403	0.99764347
+3, section 3	all	order accuracy	combined_regional, 20-40 Mb	36069	149	0.60102318	0.59884112	0.60320524	0.99902964
+3, section 3	all	order accuracy	combined_regional, 40-80 Mb	36003	149	0.61439311	0.61188645	0.61689976	0.99541705
+3, section 3	all	order accuracy	combined_regional, >80 Mb	32317	149	0.62023458	0.61681243	0.62365673	0.96039236
+3, section 3	all	order accuracy	combined_regional, 20-80 Mb	36074	149	0.60944344	0.60731462	0.61157226	0.9998614
+3, section 3	all	order accuracy	combined_regional, 20-80, >5 from genes Mb	35413	149	0.60947811	0.60633916	0.61261706	0.96690481
+3, section 3	all	order accuracy	combined_regional, 20-80, >10 from genes Mb	10681	149	0.62269406	0.61539348	0.62999464	0.83559592
+3, section 3	all	order accuracy	combined_chromosome, 2-5 Mb	35914	149	0.55866618	0.55649729	0.56083507	0.98009133
+3, section 3	all	order accuracy	combined_chromosome, 5-10 Mb	36017	149	0.57591368	0.57385491	0.57797245	0.99111531
+3, section 3	all	order accuracy	combined_chromosome, 10-20 Mb	36070	149	0.58372761	0.5815901	0.58586512	0.9974494
+3, section 3	all	order accuracy	combined_chromosome, 20-40 Mb	36069	149	0.59217748	0.58991854	0.59443642	0.99930688
+3, section 3	all	order accuracy	combined_chromosome, 40-80 Mb	36003	149	0.60291449	0.60033453	0.60549444	0.99575035
+3, section 3	all	order accuracy	combined_chromosome, >80 Mb	32317	149	0.59949974	0.59593274	0.60306675	0.96209425
+3, section 3	all	order accuracy	combined_chromosome, 20-80 Mb	36074	149	0.5988531	0.59660142	0.60110478	0.99988912
+3, section 3	all	order accuracy	combined_chromosome, 20-80, >5 from genes Mb	35413	149	0.60359933	0.60053319	0.60666547	0.96823201
+3, section 3	all	order accuracy	combined_chromosome, 20-80, >10 from genes Mb	10681	149	0.62576736	0.61857557	0.63295916	0.84449022
+3, section 3	all	order difference	regional - best_gene, 2-5 Mb	35914	149	0.0037736773	0.0018374908	0.0057098638	0.32691986
+3, section 3	all	order difference	regional - best_gene, 5-10 Mb	36017	149	0.0022911533	0.00066986207	0.0039124444	0.35933032
+3, section 3	all	order difference	regional - best_gene, 10-20 Mb	36070	149	0.0031127812	0.0017066603	0.0045189021	0.40989742
+3, section 3	all	order difference	regional - best_gene, 20-40 Mb	36069	149	0.0040243904	0.002598744	0.0054500368	0.4529097
+3, section 3	all	order difference	regional - best_gene, 40-80 Mb	36003	149	0.0026238807	0.00083418246	0.0044135789	0.45693414
+3, section 3	all	order difference	regional - best_gene, >80 Mb	32317	149	0.0042717394	0.0019427132	0.0066007656	0.38700993
+3, section 3	all	order difference	regional - best_gene, 20-80 Mb	36074	149	0.0032372015	0.0018834562	0.0045909468	0.48029051
+3, section 3	all	order difference	regional - best_gene, 20-80, >5 from genes Mb	35413	149	0.00012717286	-0.0022992427	0.0025535884	0.36975122
+3, section 3	all	order difference	regional - best_gene, 20-80, >10 from genes Mb	10681	149	-0.0040965273	-0.010128389	0.0019353348	0.22235746
+3, section 3	all	order difference	regional - position, 2-5 Mb	35914	149	-0.045837404	-0.049289125	-0.042385682	0.3462438
+3, section 3	all	order difference	regional - position, 5-10 Mb	36017	149	-0.057745232	-0.060717317	-0.054773147	0.3437821
+3, section 3	all	order difference	regional - position, 10-20 Mb	36070	149	-0.057126507	-0.059872022	-0.054380992	0.36304408
+3, section 3	all	order difference	regional - position, 20-40 Mb	36069	149	-0.059190049	-0.062191548	-0.056188549	0.38199007
+3, section 3	all	order difference	regional - position, 40-80 Mb	36003	149	-0.063621772	-0.06732458	-0.059918963	0.40146654
+3, section 3	all	order difference	regional - position, >80 Mb	32317	149	-0.042770731	-0.047465512	-0.038075949	0.42541077
+3, section 3	all	order difference	regional - position, 20-80 Mb	36074	149	-0.061515223	-0.064657714	-0.058372732	0.38939402
+3, section 3	all	order difference	regional - position, 20-80, >5 from genes Mb	35413	149	-0.08362647	-0.087806287	-0.079446652	0.35690283
+3, section 3	all	order difference	regional - position, 20-80, >10 from genes Mb	10681	149	-0.1234797	-0.13442081	-0.11253859	0.28218332
+3, section 3	all	order difference	combined_regional - position, 2-5 Mb	35914	149	-0.0016131506	-0.0037000652	0.00047376403	0.32274322
+3, section 3	all	order difference	combined_regional - position, 5-10 Mb	36017	149	-0.0049450991	-0.0066476088	-0.0032425894	0.35652608
+3, section 3	all	order difference	combined_regional - position, 10-20 Mb	36070	149	-0.0019760665	-0.0036143463	-0.00033778676	0.41411145
+3, section 3	all	order difference	combined_regional - position, 20-40 Mb	36069	149	0.0011388749	-0.00055678272	0.0028345325	0.444925
+3, section 3	all	order difference	combined_regional - position, 40-80 Mb	36003	149	0.0043614567	0.0023184823	0.0064044311	0.45951726
+3, section 3	all	order difference	combined_regional - position, >80 Mb	32317	149	0.015727571	0.012961418	0.018493725	0.43113532
+3, section 3	all	order difference	combined_regional - position, 20-80 Mb	36074	149	0.0033062273	0.0016253012	0.0049871534	0.47391473
+3, section 3	all	order difference	combined_regional - position, 20-80, >5 from genes Mb	35413	149	-0.0020579443	-0.0043134464	0.00019755784	0.36746393
+3, section 3	all	order difference	combined_regional - position, 20-80, >10 from genes Mb	10681	149	-0.015001183	-0.020491869	-0.0095104974	0.18762288
+3, section 3	all	order difference	combined_regional - combined_chromosome, 2-5 Mb	35914	149	0.0044061978	0.0026198876	0.0061925081	0.30595311
+3, section 3	all	order difference	combined_regional - combined_chromosome, 5-10 Mb	36017	149	0.0025680687	0.0010282309	0.0041079064	0.35783102
+3, section 3	all	order difference	combined_regional - combined_chromosome, 10-20 Mb	36070	149	0.0050746987	0.0035576691	0.0065917283	0.42411977
+3, section 3	all	order difference	combined_regional - combined_chromosome, 20-40 Mb	36069	149	0.008845704	0.007259931	0.010431477	0.45881505
+3, section 3	all	order difference	combined_regional - combined_chromosome, 40-80 Mb	36003	149	0.011478621	0.0096177543	0.013339487	0.47576591
+3, section 3	all	order difference	combined_regional - combined_chromosome, >80 Mb	32317	149	0.020734836	0.018043532	0.02342614	0.43268249
+3, section 3	all	order difference	combined_regional - combined_chromosome, 20-80 Mb	36074	149	0.010590335	0.0090334305	0.01214724	0.49509342
+3, section 3	all	order difference	combined_regional - combined_chromosome, 20-80, >5 from genes Mb	35413	149	0.0058787829	0.0039182411	0.0078393248	0.36562844
+3, section 3	all	order difference	combined_regional - combined_chromosome, 20-80, >10 from genes Mb	10681	149	-0.0030733038	-0.00756646	0.0014198525	0.16674469
+3, section 3	all	disk	predicted	36077	149	0.1537023	0.15300751	0.15439709	1
+3, section 3	all	disk	observed	36077	149	0.1706142	0.16849359	0.17273481	0.78515398
+3, section 3	all	disk	predicted - observed	36077	149	-0.016911896	-0.01884201	-0.014981782	0.52351914

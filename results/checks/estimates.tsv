@@ -1,0 +1,253 @@
+check	name	mouse	estimate	lo	hi	n
+match at the gene	RNA foci	2	0.62	0.55483724	0.68516276	200
+match at the gene	RNA foci	3	0.65567766	0.59706923	0.71428608	273
+match at the gene	both foci rotated together, mean of 23 angles	2	0.074565217	0.063525391	0.085605043	200
+match at the gene	both foci rotated together, mean of 23 angles	3	0.073100812	0.065885841	0.080315784	273
+match at the gene	RNA foci - rotated	2	0.54543478	0.48458165	0.60628791	200
+match at the gene	RNA foci - rotated	3	0.58257684	0.52781019	0.6373435	273
+match at the gene	largest rate among the 23 angles	2	0.505	NA	NA	200
+match at the gene	largest rate among the 23 angles	3	0.56410256	NA	NA	273
+match at the gene	foci of another cell, same gene and section	2	0.022236831	0.018226825	0.026246838	198
+match at the gene	foci of another cell, same gene and section	3	0.025897538	0.020880806	0.03091427	271
+match at the gene	RNA foci, reflected foci also >2.5 um apart	2	0.63432836	0.55119019	0.71746652	134
+match at the gene	RNA foci, reflected foci also >2.5 um apart	3	0.65608466	0.5840702	0.72809911	189
+match at the gene	one focus reflected, still >2.5 um apart	2	0.059701493	0.015390864	0.10401212	134
+match at the gene	one focus reflected, still >2.5 um apart	3	0.063492063	0.029723667	0.09726046	189
+match by rank	0-0.03%	2	0.58461538	0.47559294	0.69363783	65
+match by rank	0-0.03%	3	0.74157303	0.65195157	0.8311945	89
+match by rank, reflected	0-0.03%	2	0.046153846	-0.0055688136	0.097876506	65
+match by rank, reflected	0-0.03%	3	0.033707865	-0.0036006504	0.071016381	89
+match by rank	0.03-0.1%	2	0.63703704	0.5571641	0.71690997	135
+match by rank	0.03-0.1%	3	0.61413043	0.54094657	0.6873143	184
+match by rank, reflected	0.03-0.1%	2	0.059259259	0.020706938	0.097811581	135
+match by rank, reflected	0.03-0.1%	3	0.059782609	0.025496047	0.09406917	184
+match by rank	0.1-0.3%	2	0.48514851	0.42848732	0.54180971	303
+match by rank	0.1-0.3%	3	0.41814159	0.37224975	0.46403344	452
+match by rank, reflected	0.1-0.3%	2	0.04290429	0.017156222	0.068652358	303
+match by rank, reflected	0.1-0.3%	3	0.030973451	0.015238709	0.046708193	452
+match by rank	0.3-1%	2	0.29665072	0.26756676	0.32573468	836
+match by rank	0.3-1%	3	0.29812207	0.27200027	0.32424386	1278
+match by rank, reflected	0.3-1%	2	0.063397129	0.047411299	0.079382959	836
+match by rank, reflected	0.3-1%	3	0.049295775	0.037741026	0.060850523	1278
+match by rank	1-3%	2	0.19001454	0.16972263	0.21030646	2063
+match by rank	1-3%	3	0.18768012	0.17284386	0.20251638	2776
+match by rank, reflected	1-3%	2	0.046049443	0.037641143	0.054457742	2063
+match by rank, reflected	1-3%	3	0.055475504	0.046620537	0.064330472	2776
+match by rank	3-10%	2	0.11357259	0.10462427	0.1225209	6771
+match by rank	3-10%	3	0.12307019	0.11578322	0.13035715	9133
+match by rank, reflected	3-10%	2	0.050214149	0.045446049	0.054982248	6771
+match by rank, reflected	3-10%	3	0.050804774	0.046269555	0.055339993	9133
+match by rank	10-30%	2	0.07148339	0.067151539	0.07581524	18242
+match by rank	10-30%	3	0.066262451	0.062793368	0.069731535	25399
+match by rank, reflected	10-30%	2	0.050323429	0.047138282	0.053508577	18242
+match by rank, reflected	10-30%	3	0.046458522	0.043839468	0.049077576	25399
+match by rank	30-100%	2	0.035562694	0.033721639	0.037403748	43585
+match by rank	30-100%	3	0.035146282	0.033614637	0.036677927	62311
+match by rank, reflected	30-100%	2	0.039210738	0.03727179	0.041149686	43585
+match by rank, reflected	30-100%	3	0.03790663	0.036281343	0.039531916	62311
+match by cell class	Gluta	2	0.625	0.55617295	0.69382705	184
+match by cell class	Gluta	3	0.67315175	0.61278368	0.73351982	257
+match by cell class, reflected	Gluta	2	0.059782609	0.022212576	0.097352642	184
+match by cell class, reflected	Gluta	3	0.042801556	0.018228798	0.067374315	257
+selected by DNA separation, Grm8	0-1	2	0.038834951	0.00090612186	0.076763781	103
+selected by DNA separation, Grm8	0-1	3	0.024691358	0.00081884094	0.048563875	162
+selected by DNA separation, Grm8	1-2	2	0.034825871	0.0097411766	0.059910565	201
+selected by DNA separation, Grm8	1-2	3	0.032967033	0.013717597	0.052216469	364
+selected by DNA separation, Grm8	2-3	2	0.045643154	0.020022435	0.071263872	241
+selected by DNA separation, Grm8	2-3	3	0.051229508	0.031529001	0.070930016	488
+selected by DNA separation, Grm8	3-4	2	0.088967972	0.05578615	0.12214979	281
+selected by DNA separation, Grm8	3-4	3	0.082733813	0.058237881	0.10722974	556
+selected by DNA separation, Grm8	4-5	2	0.10661765	0.068742635	0.14449266	272
+selected by DNA separation, Grm8	4-5	3	0.097029703	0.068682213	0.12537719	505
+selected by DNA separation, Grm8	5-6	2	0.11155378	0.07067703	0.15243054	251
+selected by DNA separation, Grm8	5-6	3	0.078703704	0.053268587	0.10413882	432
+selected by DNA separation, Grm8	6-8	2	0.05	0.019903591	0.080096409	280
+selected by DNA separation, Grm8	6-8	3	0.066666667	0.03982253	0.093510803	480
+selected by DNA separation, Grm8	8-20	2	0.057971014	0.0035790123	0.11236302	69
+selected by DNA separation, Grm8	8-20	3	0.046875	0.011188565	0.082561435	128
+selected by cell class, Grm8	Gluta	2	0.12096774	0.094482857	0.14745263	992
+selected by cell class, Grm8	Gluta	3	0.10663879	0.090222543	0.12305503	1913
+selected by detections, Grm8	0-0	2	0	0	0	615
+selected by detections, Grm8	0-0	3	0	0	0	1319
+selected by detections, Grm8	1-2	2	0	0	0	197
+selected by detections, Grm8	1-2	3	0	0	0	484
+selected by detections, Grm8	3-4	2	0	0	0	128
+selected by detections, Grm8	3-4	3	0.013227513	0.0017662244	0.024688802	378
+selected by detections, Grm8	5-8	2	0.073770492	0.041099742	0.10644124	244
+selected by detections, Grm8	5-8	3	0.16611842	0.13457784	0.197659	608
+selected by detections, Grm8	9-16	2	0.15921788	0.12105641	0.19737934	358
+selected by detections, Grm8	9-16	3	0.30254777	0.25346104	0.3516345	314
+selected by detections, Grm8	17-1000	2	0.30128205	0.23495189	0.36761221	156
+selected by detections, Grm8	17-1000	3	0.58333333	0.31946042	0.84720625	12
+selected by DNA separation, all	0-1	2	0.0059701493	0.0011766199	0.010763679	1005
+selected by DNA separation, all	0-1	3	0.0029282577	5.8538583e-05	0.0057979768	1366
+selected by DNA separation, all	1-2	2	0.0039880359	0.0012974237	0.006678648	2006
+selected by DNA separation, all	1-2	3	0.0048027444	0.0021668655	0.0074386233	2915
+selected by DNA separation, all	2-3	2	0.00862423	0.0050592543	0.012189206	2435
+selected by DNA separation, all	2-3	3	0.0081723626	0.0054488175	0.010895908	4038
+selected by DNA separation, all	3-4	2	0.015727871	0.010932475	0.020523268	2734
+selected by DNA separation, all	3-4	3	0.013436123	0.0099766571	0.01689559	4540
+selected by DNA separation, all	4-5	2	0.016236162	0.011441707	0.021030618	2710
+selected by DNA separation, all	4-5	3	0.015181195	0.011229927	0.019132463	4084
+selected by DNA separation, all	5-6	2	0.020316027	0.014939329	0.025692725	2215
+selected by DNA separation, all	5-6	3	0.01439951	0.010183127	0.018615892	3264
+selected by DNA separation, all	6-8	2	0.011330256	0.0068572737	0.015803238	2383
+selected by DNA separation, all	6-8	3	0.012122921	0.0080148144	0.016231027	3547
+selected by DNA separation, all	8-20	2	0.0088626292	0.00089552651	0.016829732	677
+selected by DNA separation, all	8-20	3	0.0089641434	0.0032779098	0.014650377	1004
+selected by cell class, all	GABA	2	0.0057708162	0.0017290534	0.0098125789	1213
+selected by cell class, all	GABA	3	0.0063916328	0.0027029472	0.010080318	1721
+selected by cell class, all	Gluta	2	0.020284423	0.01717808	0.023390766	9071
+selected by cell class, all	Gluta	3	0.017407207	0.015160231	0.019654182	14764
+selected by cell class, all	Oligo	2	0.00083682008	-0.00014116296	0.0018148031	3585
+selected by cell class, all	Oligo	3	0.00041076196	-0.00016358546	0.00098510939	4869
+selected by detections, all	0-0	2	0	0	0	8271
+selected by detections, all	0-0	3	0	0	0	14704
+selected by detections, all	1-2	2	0	0	0	3746
+selected by detections, all	1-2	3	0	0	0	5712
+selected by detections, all	3-4	2	0.00398142	0.00089380197	0.0070690381	1507
+selected by detections, all	3-4	3	0.0082644628	0.0041984768	0.012330449	1936
+selected by detections, all	5-8	2	0.043380703	0.033756818	0.053004588	1337
+selected by detections, all	5-8	3	0.08370607	0.0691788	0.098233341	1565
+selected by detections, all	9-16	2	0.099192618	0.078184658	0.12020058	867
+selected by detections, all	9-16	3	0.15591398	0.13092204	0.18090592	744
+selected by detections, all	17-1000	2	0.11441648	0.080478155	0.1483548	437
+selected by detections, all	17-1000	3	0.10309278	0.035155492	0.17103008	97
+repeats	remove, draw 0: original pairs that keep two scored foci	0	0.99854757	NA	NA	1377
+repeats	remove, draw 0: original pairs selected again	0	0.21132898	NA	NA	1377
+repeats	remove, draw 0: original pairs, match	2	0.41	0.33747865	0.48252135	200
+repeats	remove, draw 0: original pairs, match	3	0.47985348	0.42360128	0.53610568	273
+repeats	remove, draw 0: original pairs, reflected	2	0.055	0.021490891	0.088509109	200
+repeats	remove, draw 0: original pairs, reflected	3	0.04029304	0.017182315	0.063403766	273
+repeats	remove, draw 0: new selection, match	2	0.3852459	0.29463462	0.47585718	122
+repeats	remove, draw 0: new selection, match	3	0.51904762	0.44844229	0.58965295	210
+repeats	remove, draw 0: new selection, reflected	2	0.040983607	0.0040738289	0.077893384	122
+repeats	remove, draw 0: new selection, reflected	3	0.047619048	0.015685837	0.079552258	210
+repeats	remove, draw 1: original pairs that keep two scored foci	0	0.99927378	NA	NA	1377
+repeats	remove, draw 1: original pairs selected again	0	0.20551924	NA	NA	1377
+repeats	remove, draw 1: original pairs, match	2	0.41	0.33758938	0.48241062	200
+repeats	remove, draw 1: original pairs, match	3	0.49084249	0.4296566	0.55202838	273
+repeats	remove, draw 1: original pairs, reflected	2	0.045	0.014740483	0.075259517	200
+repeats	remove, draw 1: original pairs, reflected	3	0.043956044	0.017220307	0.070691781	273
+repeats	remove, draw 1: new selection, match	2	0.44628099	0.36378107	0.52878091	121
+repeats	remove, draw 1: new selection, match	3	0.48292683	0.4105785	0.55527516	205
+repeats	remove, draw 1: new selection, reflected	2	0.049586777	0.0097439452	0.089429609	121
+repeats	remove, draw 1: new selection, reflected	3	0.043902439	0.012496111	0.075308767	205
+repeats	remove, draw 2: original pairs that keep two scored foci	0	0.99854757	NA	NA	1377
+repeats	remove, draw 2: original pairs selected again	0	0.21350763	NA	NA	1377
+repeats	remove, draw 2: original pairs, match	2	0.41	0.33952683	0.48047317	200
+repeats	remove, draw 2: original pairs, match	3	0.51282051	0.455907	0.56973402	273
+repeats	remove, draw 2: original pairs, reflected	2	0.04	0.01076431	0.06923569	200
+repeats	remove, draw 2: original pairs, reflected	3	0.04029304	0.01698053	0.06360555	273
+repeats	remove, draw 2: new selection, match	2	0.45038168	0.36306291	0.53770045	131
+repeats	remove, draw 2: new selection, match	3	0.49029126	0.42399249	0.55659004	206
+repeats	remove, draw 2: new selection, reflected	2	0.045801527	0.01036326	0.081239793	131
+repeats	remove, draw 2: new selection, reflected	3	0.04368932	0.015584127	0.071794513	206
+repeats	remove, draw 3: original pairs that keep two scored foci	0	0.99854757	NA	NA	1377
+repeats	remove, draw 3: original pairs selected again	0	0.20915033	NA	NA	1377
+repeats	remove, draw 3: original pairs, match	2	0.41	0.33384906	0.48615094	200
+repeats	remove, draw 3: original pairs, match	3	0.50915751	0.45095307	0.56736195	273
+repeats	remove, draw 3: original pairs, reflected	2	0.045	0.014740483	0.075259517	200
+repeats	remove, draw 3: original pairs, reflected	3	0.036630037	0.014458154	0.058801919	273
+repeats	remove, draw 3: new selection, match	2	0.42735043	0.33513798	0.51956287	117
+repeats	remove, draw 3: new selection, match	3	0.48039216	0.40761662	0.55316769	204
+repeats	remove, draw 3: new selection, reflected	2	0.05982906	0.017637561	0.10202056	117
+repeats	remove, draw 3: new selection, reflected	3	0.039215686	0.012179767	0.066251606	204
+repeats	strict, draw 0: original pairs that keep two scored foci	0	0.99709513	NA	NA	1377
+repeats	strict, draw 0: original pairs selected again	0	0.22803195	NA	NA	1377
+repeats	strict, draw 0: original pairs, match	2	0.36	0.28777384	0.43222616	200
+repeats	strict, draw 0: original pairs, match	3	0.43589744	0.37926867	0.4925262	273
+repeats	strict, draw 0: original pairs, reflected	2	0.06	0.025840631	0.094159369	200
+repeats	strict, draw 0: original pairs, reflected	3	0.051282051	0.025435508	0.077128595	273
+repeats	strict, draw 0: new selection, match	2	0.328125	0.2496421	0.4066079	128
+repeats	strict, draw 0: new selection, match	3	0.44600939	0.37514639	0.51687239	213
+repeats	strict, draw 0: new selection, reflected	2	0.03125	-0.0060691052	0.068569105	128
+repeats	strict, draw 0: new selection, reflected	3	0.0657277	0.030051461	0.10140394	213
+dividing line	RNA foci	2	0.82901806	0.80812048	0.84991565	292
+dividing line	RNA foci	3	0.82065216	0.80142673	0.83987759	415
+dividing line	random direction, same distance from the center	2	0.68115731	0.67033651	0.69197811	292
+dividing line	random direction, same distance from the center	3	0.68658091	0.67528339	0.69787842	415
+dividing line	RNA foci - random direction, same distance from the center	2	0.14786075	0.13272098	0.16300053	292
+dividing line	RNA foci - random direction, same distance from the center	3	0.13407126	0.11999103	0.14815148	415
+dividing line	shape of other RNA	2	0.69415231	0.67438437	0.71392025	292
+dividing line	shape of other RNA	3	0.71356854	0.69426432	0.73287277	415
+dividing line	RNA foci - shape of other RNA	2	0.13486575	0.1107446	0.1589869	292
+dividing line	RNA foci - shape of other RNA	3	0.10708362	0.0853382	0.12882904	415
+dividing line	one focus	2	0.78654441	0.7669576	0.80613121	292
+dividing line	one focus	3	0.77443054	0.75627993	0.79258115	415
+dividing line	RNA foci - one focus	2	0.042473655	0.023956407	0.060990904	292
+dividing line	RNA foci - one focus	3	0.046221624	0.028504418	0.063938831	415
+dividing line	DNA alone (two-means)	2	0.92275319	0.90856923	0.93693716	292
+dividing line	DNA alone (two-means)	3	0.91663502	0.90377047	0.92949956	415
+dividing line	RNA foci - DNA alone (two-means)	2	-0.093735132	-0.10941921	-0.078051054	292
+dividing line	RNA foci - DNA alone (two-means)	3	-0.095982854	-0.11279575	-0.079169959	415
+dividing line	RNA foci, same chromosome - other chromosomes	2	0.17359434	0.15001671	0.19717197	286
+dividing line	RNA foci, same chromosome - other chromosomes	3	0.16649404	0.14561579	0.1873723	408
+orientation, matched targets	same chromosome	2	0.30194599	0.25952908	0.34436291	292
+orientation, matched targets	same chromosome	3	0.27114798	0.23098539	0.31131056	415
+orientation, matched targets	one other chromosome	2	-0.0058448171	-0.0092703103	-0.0024193239	286
+orientation, matched targets	one other chromosome	3	-0.0029185106	-0.0051210767	-0.00071594459	408
+distance between homologs, near - far, adjusted	same chromosome	2	-1.2435332	-1.5846222	-0.90244422	292
+distance between homologs, near - far, adjusted	same - other chromosomes	2	-1.3025269	-1.6822212	-0.92283271	286
+distance between homologs, near - far, adjusted	same chromosome	3	-1.2451453	-1.5346347	-0.95565581	415
+distance between homologs, near - far, adjusted	same - other chromosomes	3	-1.2901972	-1.6020732	-0.97832118	408
+maps	gain over average position	2	0.13454832	0.12755956	0.14153709	39061
+maps	gain over average position	3	0.10516041	0.1011626	0.10915823	68588
+maps	cells without a selected pair: over average position	2	0.1290305	0.12195869	0.13610231	35259
+maps	cells without a selected pair: over average position	3	0.10223356	0.098072636	0.10639448	63162
+maps	cells without a selected pair: over other chromosomes	2	0.20558577	0.19625525	0.21491629	34213
+maps	cells without a selected pair: over other chromosomes	3	0.17684205	0.17146017	0.18222393	60064
+maps	over average position shaped by other RNA	2	0.12915522	0.12151251	0.13679794	39061
+maps	over average position shaped by other RNA	3	0.096385617	0.09194056	0.10083067	68588
+maps	shaped over plain average position	2	0.0053931	0.0036606288	0.0071255712	39061
+maps	shaped over plain average position	3	0.0087747959	0.0074890874	0.010060504	68588
+maps	chromosome map over best gene	2	0.047350848	0.04489674	0.049804957	39061
+maps	chromosome map over best gene	3	0.035616168	0.033920423	0.037311913	68588
+maps	disk probability, predicted	2	0.14925796	0.1483607	0.15015522	39061
+maps	disk probability, predicted	3	0.14330092	0.1427475	0.14385434	68588
+maps	disk probability, observed	2	0.17428902	0.1718824	0.17669564	39061
+maps	disk probability, observed	3	0.1667759	0.165291	0.1682608	68588
+maps by score_bin	(-inf, 0.02] (11% measured)	2	-0.0062030822	-0.010826863	-0.0015793017	2946
+maps by score_bin	(-inf, 0.02] (11% measured)	3	-0.0066927369	-0.0096983676	-0.0036871061	6766
+maps by score_bin	(0.02, 0.05] (14% measured)	2	0.03009279	0.024993223	0.035192357	7738
+maps by score_bin	(0.02, 0.05] (14% measured)	3	0.026905764	0.023377587	0.030433941	17748
+maps by score_bin	(0.05, 0.1] (20% measured)	2	0.087631969	0.081506076	0.093757862	10855
+maps by score_bin	(0.05, 0.1] (20% measured)	3	0.085460383	0.080725744	0.090195023	21100
+maps by score_bin	(0.1, 0.15] (25% measured)	2	0.15878957	0.15021	0.16736915	6811
+maps by score_bin	(0.1, 0.15] (25% measured)	3	0.14945704	0.141519	0.15739507	9816
+maps by score_bin	(0.15, 0.3] (29% measured)	2	0.22734219	0.21791972	0.23676465	7234
+maps by score_bin	(0.15, 0.3] (29% measured)	3	0.22139215	0.21391701	0.22886729	9364
+maps by score_bin	(0.3, inf] (35% measured)	2	0.39219275	0.37623595	0.40814954	3477
+maps by score_bin	(0.3, inf] (35% measured)	3	0.37878268	0.36459229	0.39297307	3794
+maps by gene_bin	(1, 2] (14% measured)	2	0.050925687	0.044128068	0.057723305	7165
+maps by gene_bin	(1, 2] (14% measured)	3	0.044828494	0.039853344	0.049803644	16433
+maps by gene_bin	(10, 100] (32% measured)	2	0.24297584	0.23002562	0.25592607	3478
+maps by gene_bin	(10, 100] (32% measured)	3	0.2022487	0.19052322	0.21397419	3611
+maps by gene_bin	(2, 3] (17% measured)	2	0.082650216	0.073398731	0.0919017	7139
+maps by gene_bin	(2, 3] (17% measured)	3	0.073955185	0.067865078	0.080045292	13864
+maps by gene_bin	(3, 4] (19% measured)	2	0.1201213	0.10953209	0.13071052	5793
+maps by gene_bin	(3, 4] (19% measured)	3	0.10728983	0.1004731	0.11410657	10396
+maps by gene_bin	(4, 6] (21% measured)	2	0.162695	0.1541776	0.17121241	7821
+maps by gene_bin	(4, 6] (21% measured)	3	0.13358384	0.12728263	0.13988505	13031
+maps by gene_bin	(6, 10] (25% measured)	2	0.19403775	0.18474516	0.20333035	7665
+maps by gene_bin	(6, 10] (25% measured)	3	0.16567359	0.15902689	0.17232028	11253
+maps by cls	Astro (10% measured)	2	0.10378063	0.089958479	0.11760279	1724
+maps by cls	Astro (10% measured)	3	0.066781626	0.053224024	0.080339228	2853
+maps by cls	Endo (9% measured)	2	0.074928031	0.056252559	0.093603503	1051
+maps by cls	Endo (9% measured)	3	0.06850231	0.053952086	0.083052535	1617
+maps by cls	GABA (18% measured)	2	0.17285145	0.15855344	0.18714946	3185
+maps by cls	GABA (18% measured)	3	0.15517767	0.1465265	0.16382884	5588
+maps by cls	Gluta (23% measured)	2	0.16893202	0.16200914	0.1758549	23527
+maps by cls	Gluta (23% measured)	3	0.12592185	0.12203398	0.12980972	45627
+maps by cls	Micro (16% measured)	2	0.010387674	-0.0090625666	0.029837916	1058
+maps by cls	Micro (16% measured)	3	-0.017478182	-0.031587325	-0.0033690391	1303
+maps by cls	Oligo (20% measured)	2	0.052563553	0.044004185	0.061122921	7550
+maps by cls	Oligo (20% measured)	3	0.025544223	0.019703202	0.031385245	10237
+maps by cls	Peri (16% measured)	2	0.08387437	0.056109732	0.11163901	650
+maps by cls	Peri (16% measured)	3	0.051450776	0.033751447	0.069150105	897
+maps by cls	SMC (10% measured)	2	0.03458599	-0.00016225193	0.069334231	227
+maps by cls	SMC (10% measured)	3	0.02907378	-0.006603141	0.0647507	363
+maps	gain reweighted to all generated maps	2	0.10341744	0.097347546	0.10948732	39061
+maps	share of generated maps in strata with DNA	2	0.89669505	NA	NA	187416
+maps	gain reweighted to all generated maps	3	0.076125257	0.072489738	0.079760776	68588
+maps	share of generated maps in strata with DNA	3	0.98140025	NA	NA	380704

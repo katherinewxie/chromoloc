@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+.pytest_cache/
+.venv/
+# Public inputs and intermediate files are never committed
+data/raw/
+work/
+output/
+results/cortex/per_map.parquet
+results/cerebellum/per_map.parquet

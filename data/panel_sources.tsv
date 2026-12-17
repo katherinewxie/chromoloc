@@ -1,0 +1,7 @@
+name	bytes	sha256	url
+fang_1.xlsx	31589	bdabf93e017f146b8ad50c4dd724bf23d5f093806e894a0ac64814bd2f6d28b6	https://cdn.elifesciences.org/articles/90029/elife-90029-supp1-v1.xlsx
+fang_2.xlsx	704717	e259948fca6b4184f51656936898a9c994458b8e1ebb94ce127ab85c67a12d9a	https://cdn.elifesciences.org/articles/90029/elife-90029-supp2-v1.xlsx
+fang_3.xlsx	11409	105f725d58ddb1b4c81d288fe014ee2cc35fc04ba6468a5473b3a7507929d612	https://cdn.elifesciences.org/articles/90029/elife-90029-supp3-v1.xlsx
+gencode_vm25.txt.gz	6109101	180b25ada3e8c751643517b792a006db8e5b307a398e40fde79583ca03412bca	https://genome-browser.s3.amazonaws.com/goldenPath/mm10/database/wgEncodeGencodeCompVM25.txt.gz
+mm10.txt.gz	3291917	31b4c77f90b3cd0f9bc694996a97fc0c2eaa237d386263157c8a7f6fa2a9e291	https://hgdownload.soe.ucsc.edu/goldenPath/mm10/database/ncbiRefSeqCurated.txt.gz
+mm10.2bit	714784109	4de06ca0bfca5417ae3782c09cf2caf7afc97c190172f60dc07b783f1bc6f39d	https://hgdownload.soe.ucsc.edu/goldenPath/mm10/bigZips/mm10.2bit

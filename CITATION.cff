@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper."
+title: "Inferring homologous chromosome organization from conventional spatial transcriptomics"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/katherinewxie/rna-localization"
+authors:
+  - family-names: Xie
+    given-names: Katherine
+    affiliation: "University of California, Irvine"
